@@ -10,7 +10,8 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/trzy-walki-trzy-zwyciestwa-bytomska-piesciarka-najlepsza-zawodniczka-turnieju-u17"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Kolejny sukces młodej zawodniczki Bytomskiej Akademii Boksu. Wiktoria Łuczak stoczyła trzy zwycięskie pojedynki podczas Międzynarodowego Pucharu Polski w boksie, zdobywając złoty medal oraz tytuł najlepszej pięściarki w kategorii U17.
