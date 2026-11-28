@@ -10,7 +10,8 @@ location: "Śląski Szpital Urologiczny w Katowicach"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/nowa-jakosc-leczenia-w-katowicach-zakonczono-modernizacje-szpitala-urologicznego"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 W Katowicach oficjalnie podsumowano zakończoną modernizację Śląskiego Szpitala Urologicznego. Prace opiewały na kwotę blisko 60 mln zł, pozyskanych głównie z Krajowego Planu Odbudowy.
