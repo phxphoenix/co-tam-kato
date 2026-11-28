@@ -10,7 +10,8 @@ location: "ul. Jana Śliwki, Gliwice"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/przy-dawnej-fabryce-drutu-ruszy-rozbiorka-zmieni-sie-trasa-pieszych"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Od poniedziałku, 30 listopada, na terenie dawnej Fabryki Drutu przy ul. Jana Śliwki w Gliwicach prowadzone będą prace rozbiórkowe budynków oraz ogrodzenia. Roboty potrwają do połowy grudnia.
