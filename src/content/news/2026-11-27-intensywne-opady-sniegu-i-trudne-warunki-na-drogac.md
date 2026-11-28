@@ -10,7 +10,8 @@ location: "Katowice i aglomeracja śląska"
 isAlert: true
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-drodze/Intensywne-opady-sniegu-w-Katowicach-MPGK-szykuje-ponad-30-pojazdow-do-walki-z-zima/idn:13781"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Region Górnośląsko-Zagłębiowskiej Metropolii zmaga się z atakiem zimy. W nocnych opadach przybyło miejscami nawet do 20 cm śniegu, co mocno utrudnia ruch drogowy w Katowicach i sąsiednich miastach.
