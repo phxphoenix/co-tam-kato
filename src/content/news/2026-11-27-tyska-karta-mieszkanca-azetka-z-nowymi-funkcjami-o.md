@@ -10,7 +10,8 @@ location: "Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/tyszanie-skorzystali-ze-znizek-juz-blisko-17-tys-razy-azetka-zyska-kolejne-funkcje"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Tyska Karta Mieszkańca AZetka podsumowuje pierwszy rok działania. Mieszkańcy korzystający z ponad 200 oferowanych rabatów u partnerów karty zaoszczędzili dotąd blisko 150 tysięcy złotych.
