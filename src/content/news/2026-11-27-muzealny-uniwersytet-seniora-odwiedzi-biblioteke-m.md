@@ -10,7 +10,8 @@ location: "Muzeum Śląskie w Katowicach"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8829"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 W ramach cyklu Muzealny Uniwersytet Seniora w czwartek 3 grudnia 2026 roku o godzinie 11:00 odbędzie się specjalne spotkanie pt. „Tajemnice muzealnej biblioteki”.
