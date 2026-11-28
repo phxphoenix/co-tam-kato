@@ -10,7 +10,8 @@ location: "Muzeum Śląskie w Katowicach"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8829"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Muzeum Śląskie w Katowicach zaprasza seniorów na kolejne spotkanie w ramach Muzealnego Uniwersytetu Seniora. Tym razem wydarzenie odsłoni „Tajemnice muzealnej biblioteki” podczas wyjątkowej wizyty w zazwyczaj niedostępnych dla gości przestrzeniach.
