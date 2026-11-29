@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-10 lat"
 sourceUrl: "https://kosmos.katowice.pl/repertuar/filmowe-popoludnie-dla-dzieci-fajer-i-pult-warsztaty/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kino Kosmos w Katowicach przygotowało wyjątkową propozycję dla rodzin z dziećmi. W niedzielę, 22 listopada 2026 roku o godzinie 14:00, w Sali Nostromo odbędzie się seans w ramach cyklu „Filmowe popołudnie dla dzieci”.

@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/11/18/newag-dostarczy-nowe-pociagi-dla-gzm-i-wojewodztwa-slaskiego-rozstrzygnieto-przetarg-na-zakup-32-pojazdow/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Firma Newag złożyła najkorzystniejszą ofertę w przetargu na dostawę 32 nowoczesnych elektrycznych zespołów trakcyjnych (EZT) przeznaczonych do obsługi połączeń kolejowych na terenie Górnośląsko-Zagłębiowskiej Metropolii i województwa śląskiego.

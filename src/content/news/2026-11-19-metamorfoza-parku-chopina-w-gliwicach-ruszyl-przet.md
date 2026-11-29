@@ -10,7 +10,7 @@ location: "Park Chopina, Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/zielone-gliwice/odbrukowania-nowe-drzewa-i-podswietlenia-park-chopina-czeka-metamorfoza"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miejski Zarząd Usług Komunalnych w Gliwicach ogłosił przetarg na kompleksową modernizację i zazielenienie centralnej części Parku Chopina. W planach jest usunięcie 700 m² betonowej kostki wzdłuż głównej alei prowadzącej od skrzyżowania ulic Berbeckiego i Sienkiewicza do Palmiarni Miejskiej.
