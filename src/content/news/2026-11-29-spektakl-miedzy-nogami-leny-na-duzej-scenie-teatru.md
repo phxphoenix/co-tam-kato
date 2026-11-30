@@ -10,7 +10,8 @@ location: "Teatr Śląski – Duża Scena"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/caravaggio-agata-duda-gracz/"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Na Dużej Scenie Teatru Śląskiego im. Stanisława Wyspiańskiego w Katowicach zostanie zaprezentowany spektakl „Między nogami Leny, czyli Zaśnięcie Najświętszej Marii Panny według Caravaggia” w reżyserii Agaty Dudy-Gracz. Przedstawienie rozpocznie się w niedzielę, 29 listopada o godz. 17:00.
