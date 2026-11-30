@@ -10,7 +10,8 @@ location: "Kino Kosmos (Sala Nostromo), Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/kf-ambasada-rocky/"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Klub Filmowy Ambasada w Katowicach zaprasza na pokaz zdobywcy trzech Oscarów – filmu „Rocky” w reżyserii Johna G. Avildsena ze kultową rolą Sylvestra Stallone’a.
