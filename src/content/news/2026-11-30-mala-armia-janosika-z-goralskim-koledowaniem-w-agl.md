@@ -12,7 +12,8 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "https://pik.katowice.pl/mala-armia-janosika-koncert-slask/"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Największa góralska orkiestra w Polsce – Mała Armia Janosika – ponownie wyrusza w trasę koncertową pod hasłem góralskiego kolędowania od Giewontu aż po Hel.
