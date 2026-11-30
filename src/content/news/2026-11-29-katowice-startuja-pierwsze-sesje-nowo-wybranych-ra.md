@@ -10,7 +10,8 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://slaskaopinia.pl/2026/11/29/rady-dzielnic-czas-start"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Po zatwierdzeniu wyników wyborów z 8 listopada, katowickie rady dzielnic rozpoczynają kadencję. Pierwsze sesje z udziałem nowych radnych będą odbywać się sukcesywnie od poniedziałku 30 listopada do 18 grudnia 2026 roku.
