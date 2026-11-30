@@ -10,7 +10,8 @@ location: "Kino Kosmos, Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/przedpremiera-kroniki-lasu-wildwood-napisy/"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Kino Kosmos przy ul. Sokolskiej 66 w Katowicach zaprasza na wyjątkowy seans przedpremierowy. W środę, 2 grudnia 2026 roku o godzinie 18:00 w sali Solaris pokazany zostanie film „Kroniki lasu. Wildwood” w reżyserii Travisa Knighta.
