@@ -10,7 +10,7 @@ location: "Stadion Śląski, Chorzów"
 isAlert: false
 sourceUrl: "https://superautostadionslaski.pl/wydarzenie/pilka-nozna-na-slaskim-ruch-chorzow-warta-poznan-1"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Przed kibicami piłki nożnej kolejne emocje na chorzowskim gigancie. W sobotę, 21 listopada 2026 roku o godzinie 15:30, Ruch Chorzów podejmie drużynę Warty Poznań na murawie Superauto.pl Stadionu Śląskiego.

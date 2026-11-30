@@ -10,7 +10,7 @@ location: "Nikiszowiec, Katowice"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/jarmark-na-nikiszu-2026-prawie-200-stoisk-i-trzy-dni-swiatecznej-atmosfery-znamy-szczegoly"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Jeden z najpopularniejszych jarmarków bożonarodzeniowych w regionie powraca na zabytkowe osiedle Nikiszowiec. Od 11 do 13 grudnia 2026 roku na odwiedzających czekać będzie prawie 200 stoisk z lokalnym rękodziełem, przysmakami oraz karuzela wiedeńska i plenerowe koncerty.

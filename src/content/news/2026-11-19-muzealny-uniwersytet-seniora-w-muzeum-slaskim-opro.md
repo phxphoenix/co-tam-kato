@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "10-15 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8827"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie w Katowicach kontynuuje cykl spotkań w ramach Muzealnego Uniwersytetu Seniora. Najbliższe wydarzenie odbędzie się 26 listopada 2026 roku o godzinie 11:00 i będzie w pełni poświęcone wystawie „Droga do dobrostanu”.

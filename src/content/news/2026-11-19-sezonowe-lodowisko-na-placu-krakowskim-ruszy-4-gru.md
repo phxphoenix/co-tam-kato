@@ -10,7 +10,7 @@ location: "Plac Krakowski, Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/gotowi-na-zimowa-niespodzianke-pojawi-sie-na-placu-krakowskim"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Rozpoczął się montaż sezonowego lodowiska pod chmurką na Placu Krakowskim w Gliwicach. Obiekt o powierzchni 600 m² otwarty zostanie w piątek, 4 grudnia 2026 roku, i będzie funkcjonować do końca lutego.

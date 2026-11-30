@@ -10,7 +10,7 @@ location: "Kino Kosmos, Sala Nostromo"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/violetta-villas-slaska-premiera/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Kino Kosmos przygotowało nie lada gratkę dla miłośników kina dokumentalnego i polskiej estrady. W poniedziałek, 23 listopada 2026 roku o godzinie 18:30 w Sali Nostromo odbędzie się śląska premiera filmu o Violeta Villas w reżyserii Karoliny Bielawskiej.

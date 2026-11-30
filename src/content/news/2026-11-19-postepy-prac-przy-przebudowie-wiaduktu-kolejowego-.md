@@ -10,7 +10,7 @@ location: "ul. św. Jana, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Przebudowa-wiaduktow-kolejowych-na-ul-sw-Jana-Na-jakim-etapie-sa-prace-Zdjecia/idn:13744"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Trwa kompleksowa modernizacja katowickiego węzła kolejowego prowadzona przez PKP Polskie Linie Kolejowe. Przebudowa wiaduktu nad ulicą św. Jana w samym centrum Katowic przekroczyła poziom 30 procent zaawansowania prac.
