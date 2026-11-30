@@ -10,7 +10,8 @@ location: "Aleja Jana Nowaka-Jeziorańskiego (DK 88), Gliwice"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/podsumowanie-tygodnia/podsumowanie-tygodnia-23-28-listopada"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Zarząd Dróg Miejskich w Gliwicach poinformował o planowanym rozpoczęciu prac remontowych na jezdni Alei Jana Nowaka-Jeziorańskiego (DK 88) w kierunku Wrocławia. Roboty obejmą odcinek od wagi preselekcyjnej do pasa zjazdowego na węźle Tarnogórska.
