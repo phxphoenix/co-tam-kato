@@ -12,7 +12,8 @@ isForKids: true
 ageRange: "3-6 lat"
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/nowe-przedszkole-przy-szafirowej-coraz-blizej-gliwice-podpisaly-umowe"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 W Gliwicach podpisano umowę z wykonawcą nowego budynku przedszkolnego przy ul. Szafirowej. Nowoczesny obiekt o powierzchni ponad 1600 m² pomieści osiem oddziałów przedszkolnych i zapewni opiekę około 200 dzieciom z okolicznych osiedli.
