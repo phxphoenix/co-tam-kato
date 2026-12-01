@@ -10,7 +10,7 @@ location: "Katowice, przejazdy kolejowe"
 isAlert: true
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-drodze/Surowsze-kary-na-przejazdach-kolejowych-w-Katowicach-Nawet-3-miesiace-bez-prawa-jazdy/idn:13721"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od soboty, 21 listopada 2026 roku, wchodzą w życie nowe regulacje ruchu drogowego zaostrzające sankcje za nieprzepisowe zachowanie na przejazdach kolejowo-drogowych. Kierowcy w Katowicach i całej aglomeracji muszą liczyć się z surowymi konsekwencjami w przypadku zignorowania sygnałów świetlnych lub rogatek.

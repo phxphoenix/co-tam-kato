@@ -10,7 +10,7 @@ location: "Gliwice, dzielnica Brzezinka"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/awaria-wodociagu-w-czesci-brzezinki-trwa-usuwanie-skutkow"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Przedsiębiorstwo Wodociągów i Kanalizacji w Gliwicach poinformowało o nagłej awarii sieci wodociągowej w dzielnicy Brzezinka. W piątek, 20 listopada, do godziny 22:00 trwa przerwa w dostawie wody dla mieszkańców ul. Kozielskiej (od nr 458 do 542), a także ulic: Puławskiej, Sandomierskiej, Lubelskiej, Bydgoskiej, Białostockiej, Augustowskiej, Zamojskiej, Lwowskiej, Wadowickiej, Świdnickiej i Stryjskiej.

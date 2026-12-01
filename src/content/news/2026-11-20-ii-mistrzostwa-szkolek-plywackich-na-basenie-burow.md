@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dzieci i młodzież"
 sourceUrl: "https://www.wkatowicach.eu/informacje/sportowe/175-mlodych-plywakow-na-starcie-W-niedziele-odbeda-sie-II-Mistrzostwa-Szkolek-Plywackich-na-Basenie-Burowiec/idn:13753"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 22 listopada, miejski Basen Burowiec w Katowicach stanie się areną zaciętej rywalizacji sportowej. Odbędą się tam II Mistrzostwa Szkółek Pływackich Miasta Katowice, w których swój udział zapowiedziało 175 młodych pływaków reprezentujących siedem lokalnych klubów i szkółek.

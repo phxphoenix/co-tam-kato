@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Zywa-Biblioteka-w-Katowicach-O-zyciu-z-SM-traumie-po-poronieniu-i-pomocy-kobietom-w-Kenii/idn:13747"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już we wtorek, 24 listopada, w Katowicach odbędzie się kolejna edycja wyjątkowego projektu społecznego – Żywa Biblioteka. Koncepcja opiera się na idei wypożyczania „Żywych Książek”, czyli osób wywodzących się z grup narażonych na wykluczenie, uprzedzenia lub zmagających się z trudnymi doświadczeniami życiowymi.

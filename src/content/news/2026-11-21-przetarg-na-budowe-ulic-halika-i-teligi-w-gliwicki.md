@@ -10,7 +10,7 @@ location: "Gliwice, dzielnica Żerniki"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/zerniki-blizej-dwoch-nowych-ulic-otwarto-oferty-w-przetargu"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zarząd Dróg Miejskich w Gliwicach otworzył oferty w przetargu na budowę dwóch nowych ulic w dzielnicy Żerniki: ul. Tony'ego Halika (odcinek ok. 200 m) oraz ul. Leonida Teligi (odcinek ok. 300 m). Zgłoszone propozycje cenowe wahają się od niespełna 4 mln zł do ponad 5,3 mln zł.

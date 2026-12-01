@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla każdego"
 sourceUrl: "https://www.planetarium.edu.pl/aktualnosci.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Planetarium – Śląski Park Nauki w Chorzowie zaprasza w piątek, 4 grudnia 2026 roku, na obchody swoich 71. urodzin. Z tej okazji przygotowano bogaty program skierowany do gości w każdym wieku.

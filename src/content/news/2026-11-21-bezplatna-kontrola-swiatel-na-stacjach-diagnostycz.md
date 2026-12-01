@@ -10,7 +10,7 @@ location: "Stacje kontroli pojazdów w aglomeracji katowickiej"
 isAlert: true
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/bezplatna-kontrola-swiatel-juz-21-listopada-akcja-na-ponad-1500-stacjach-w-polsce"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W najbliższą sobotę, 21 listopada 2026 roku, kierowcy w całym regionie będą mogli bezpłatnie zweryfikować stan oświetlenia w swoich samochodach. Akcja organizowana jest w ramach ogólnopolskiej kampanii „Twoje światła – Nasze bezpieczeństwo”, do której dołączyły dziesiątki stacji kontroli pojazdów w Katowicach, Chorzowie i miastach ościennych.

@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/pgg-przejmie-weglokoks-kraj-wniosek-o-zgode-trafil-do-uokik"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Do Urzędu Ochrony Konkurencji i Konsumentów wpłynął wniosek dotyczący fuzji Polskiej Grupy Górniczej ze spółką Węglokoks Kraj. Połączenie podmiotów ma nastąpić poprzez przejęcie majątku i struktur Węglokoksu Kraj przez PGG.

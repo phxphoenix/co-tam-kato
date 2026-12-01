@@ -10,7 +10,7 @@ location: "ul. Kamieńska, Bytom-Rozbark"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/kolejne-tereny-inwestycyjne-zostana-skomunikowane-ruszyla-budowa-drogi-przy-ul-kamienskiej-w-rozbarku"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Bytomiu ruszyły prace nad rozbudową drogi gminnej przy ul. Kamieńskiej w dzielnicy Rozbark. Celem inwestycji jest połączenie lokalnych działek z Aleją Jana Pawła II (DW 911).

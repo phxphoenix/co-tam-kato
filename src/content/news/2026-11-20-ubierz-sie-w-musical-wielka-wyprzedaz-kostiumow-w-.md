@@ -10,7 +10,7 @@ location: "Teatr Rozrywki w Chorzowie"
 isAlert: false
 sourceUrl: "https://teatr-rozrywki.pl/repertuar/953.html?view=event"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Teatr Rozrywki w Chorzowie przygotował nie lada gratkę dla fanów scenicznych kreacji. W sobotę, 28 listopada 2026 roku o godzinie 13:00 odbędzie się wyjątkowe wydarzenie pod hasłem „UBIERZ SIĘ W MUSICAL - WYPRZEDAŻ KOSTIUMÓW”.

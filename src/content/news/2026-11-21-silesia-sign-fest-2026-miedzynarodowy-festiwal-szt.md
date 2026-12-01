@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/patronaty-medialne/Silesia-Sign-Fest-2026-w-Katowicach-juz-trwa-Za-nami-otwarcie-Festiwalu-Sztuki-Gluchych-Zdjecia/idn:12375"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Katowicach odbywa się druga edycja festiwalu Silesia Sign-Fest – wydarzenia poświęconego sztuce i kulturze osób Głuchych oraz językowi migowemu. Tegoroczna edycja zyskała po raz pierwszy charakter międzynarodowy.

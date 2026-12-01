@@ -10,7 +10,7 @@ location: "Stadion Śląski"
 isAlert: false
 sourceUrl: "https://superautostadionslaski.pl/wydarzenie/silesia-memorial-kamili-skolimowskiej-2027"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Najlepsi lekkoatleci globu ponownie zawitają do Chorzowa. Oficjalnie ogłoszono datę kolejnej edycji Silesia Memoriału Kamili Skolimowskiej – mityng odbędzie się w niedzielę, 15 sierpnia 2027 roku o godzinie 14:00 na Stadionie Śląskim.
