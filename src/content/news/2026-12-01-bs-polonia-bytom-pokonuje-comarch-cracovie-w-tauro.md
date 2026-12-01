@@ -10,7 +10,8 @@ location: "Lodowisko im. Braci Nikodemowiczów w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/polonia-bytom-nie-zwalnia-tempa-hokeisci-z-kolejna-wygrana-w-tauron-hokej-lidze"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Hokeiści BS Polonii Bytom odnieśli kolejne zwycięstwo na własnym terenie w ramach rozgrywek TAURON Hokej Ligi. W spotkaniu rozegranym na Lodowisku im. Braci Nikodemowiczów niebiesko-czerwoni pokonali zespół Comarch Cracovii wynikiem 5:2.
