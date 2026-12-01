@@ -10,7 +10,8 @@ location: "Szpital Murcki w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Szpital-Murcki-w-Katowicach-po-wielkim-remoncie-Wiecej-lozek-dla-pacjentow-za-17-mln-zl-Zdjecia/idn:13806"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 W Szpitalu Murcki w Katowicach oficjalnie zakończono przebudowę i modernizację Zakładu Pielęgnacyjno-Opiekuńczego. Inwestycja o wartości około 17 mln zł znacząco poprawiła warunki pobytu pacjentów oraz zwiększyła dostępność opieki długoterminowej.
