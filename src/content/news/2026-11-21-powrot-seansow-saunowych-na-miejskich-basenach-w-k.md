@@ -10,7 +10,7 @@ location: "Miejskie Baseny w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/miasto/brynow-osiedle-zgrzebnioka-/Cytrusy-mentol-i-dym-Na-katowickie-baseny-wracaja-seanse-saunowe-/idn:13757"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miejskie obiekty basenowe w Katowicach (m.in. Basen Brynów) rozpoczynają nowy sezon popularnych seansów saunowych. Rytuały saunowe prowadzone przez saunamistrzów mają na celu regenerację organizmu i wzmocnienie odporności w okresie jesienno-zimowym.

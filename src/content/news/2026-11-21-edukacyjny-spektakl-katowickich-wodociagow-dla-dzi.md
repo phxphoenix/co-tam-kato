@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci"
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Historia-pieska-uratowanego-w-oczyszczalni-sciekow-trafila-na-scene-Katowickie-Wodociagi-ucza-dzieci-ze-toaleta-to-nie-smietnik/idn:13752"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Wodociągi przygotowały wyjątkowe przedstawienie teatralne dla najmłodszych, inspirowane autentyczną historią psa uratowanego w oczyszczalni ścieków. Spektakl ma w przystępny sposób przypomnieć dzieciom, że miejska kanalizacja to nie śmietnik.

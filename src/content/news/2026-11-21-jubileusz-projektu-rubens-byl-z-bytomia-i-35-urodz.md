@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Roobens-obchodzi-35-urodziny-i-10-lecie-Rubens-byl-z-Bytomia-Wielkie-swietowanie-w-Katowicach/idn:13746"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Mateusz Ledwig, znany szerszej publiczności jako Roobens, obchodzi swoje 35. urodziny oraz 10-lecie powstania słynnego projektu „Rubens był z Bytomia”. Jego żartobliwe memy łączące malarstwo klasyczne ze śląską godką od lat podbijają internet.

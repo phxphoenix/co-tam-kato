@@ -10,7 +10,7 @@ location: "Dolina Trzech Stawów w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Morsowanie-bez-samotnosci-w-Katowicach-W-Dolinie-Trzech-Stawow-odbedzie-sie-charytatywne-wydarzenie/idn:13751"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 13 grudnia 2026 roku, w katowickiej Dolinie Trzech Stawów zorganizowane zostanie charytatywne wydarzenie pod hasłem „Morsowanie bez samotności”. Celem inicjatywy jest integracja mieszkańców regionu oraz promowanie zdrowego stylu życia i zimowych kąpieli.

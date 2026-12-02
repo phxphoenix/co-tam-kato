@@ -10,7 +10,7 @@ location: "Teatr Rozrywki - Mała Scena, Chorzów"
 isAlert: false
 sourceUrl: "https://teatr-rozrywki.pl/repertuar/954.html?view=event"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Teatrze Rozrywki w Chorzowie dostępna jest końcówka puli biletów na kameralne widowisko świąteczne „Gwiazdka na kartkę”. Spektakl zaplanowano na piątek, 18 grudnia 2026 roku, o godzinie 18:00 na Małej Scenie.

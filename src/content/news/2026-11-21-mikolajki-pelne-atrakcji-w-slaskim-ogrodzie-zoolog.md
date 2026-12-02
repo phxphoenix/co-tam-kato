@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "6-14 lat"
 sourceUrl: "https://www.wkatowicach.eu/informacje/poza-katowicami/Mikolajki-pelne-atrakcji-w-Slaskim-Zoo-Swiateczna-przygoda-juz-6-grudnia/idn:13737"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Ogród Zoologiczny w Chorzowie zaprasza dzieci w wieku od 6 do 14 lat na wyjątkowe Mikołajki, które odbędą się w niedzielę, 6 grudnia 2026 roku. Na uczestników czeka pełen przygód dzień spędzony w zimowej scenerii zoo.

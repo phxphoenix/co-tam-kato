@@ -10,7 +10,7 @@ location: "Teatr Śląski w Katowicach, Duża Scena"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/gala-wreczenia-nagrody-im-kazimierza-kutza-5/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Teatr Śląski im. Stanisława Wyspiańskiego w Katowicach ogłosił sprzedaż biletów na uroczystą Galę wręczenia Nagrody im. Kazimierza Kutza. Wydarzenie zaplanowano na 16 lutego 2027 roku o godzinie 18:00 na Dużej Scenie.
