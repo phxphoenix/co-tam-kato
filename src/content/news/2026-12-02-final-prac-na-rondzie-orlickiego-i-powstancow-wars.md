@@ -10,7 +10,8 @@ location: "Gliwice, skrzyżowanie ul. Orlickiego i Powstańców Warszawy"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/rondo-orlickiego-powstancow-warszawy-na-finiszu"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Zarząd Dróg Miejskich w Gliwicach poinformował o finalnym etapie przebudowy ronda u zbiegu ulic Orlickiego i Powstańców Warszawy. W środę, 2 grudnia 2026 roku od godziny 18:00 do około północy wykonawca ułoży ostatnią warstwisko ścieralną asfaltu.
