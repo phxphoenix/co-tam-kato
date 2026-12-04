@@ -10,7 +10,7 @@ location: "Park Śląski, Chorzów"
 isAlert: false
 sourceUrl: "https://parkslaski.pl/1615-parkslaski-dziksza-strona-tauron-parku-slaskiego-odkryjcie-sciezke-przy-cieku-michalkowickim"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Park Śląski przypomina o swoich naturalnych, urokliwych zakątkach położonych z dala od głównych promenad. Jednym z nich jest zielona ścieżka spacerowa przebiegająca wzdłuż Cieku Michałkowickiego.

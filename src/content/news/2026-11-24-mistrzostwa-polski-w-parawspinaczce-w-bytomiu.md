@@ -10,7 +10,7 @@ location: "Skarpa Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/mistrzostwa-polski-w-parawspinaczce-w-bytomiu-sport-bez-barier-w-skarpie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Bytom po raz kolejny stał się centrum parawspinaczki w Polsce. W sobotę, 21 listopada, w obiekcie Skarpa Bytom odbyła się trzecia edycja mistrzostw, w której wzięło udział ponad 70 zawodniczek i zawodników z całego kraju.

@@ -10,7 +10,7 @@ location: "NOSPR, Katowice"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/spacer-dzwiekowy-25"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W wtorek, 24 listopada 2026 roku o godzinie 10:30, w gmachu Narodowej Orkiestry Symfonicznej Polskiego Radia w Katowicach odbędzie się wydarzenie edukacyjne z cyklu „Spacer dźwiękowy”.

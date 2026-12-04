@@ -10,7 +10,7 @@ location: "ul. Dworcowa, Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/podsumowanie-tygodnia/podsumowanie-tygodnia-16-21-listopada"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Drogowcy rozpoczęli prace remontowe na odcinku ulicy Dworcowej w Gliwicach, pomiędzy ulicą Kłodnicką a skrzyżowaniem z ulicą Marcina Strzody. Zadanie obejmuje wymianę zużytej nawierzchni jezdni, zniszczonej przez liczne deformacje.

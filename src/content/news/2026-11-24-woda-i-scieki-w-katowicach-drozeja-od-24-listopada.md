@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: true
 sourceUrl: "https://silesion.pl/nowe-ceny-wody-katowice-2026/?utm_source=rss&utm_medium=rss&utm_campaign=nowe-ceny-wody-katowice-2026"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od wtorku, 24 listopada 2026 roku, mieszkańcy Katowic muszą przygotować się na zmiany w rachunkach za media. Cena za każdy metr sześcienny pobranej wody oraz odprowadzonych ścieków wzrośnie do poziomu 20,45 zł.

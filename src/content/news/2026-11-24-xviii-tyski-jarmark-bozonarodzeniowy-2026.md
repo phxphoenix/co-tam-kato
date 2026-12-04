@@ -10,7 +10,7 @@ location: "Plac Baczyńskiego, Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/xviii-tyski-jarmark-bozonarodzeniowy-2026"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od 11 do 13 grudnia Plac Baczyńskiego w Tychach zamieni się w świąteczne miasteczko. W programie jarmarku zaplanowano liczne koncerty, pokazy kulinarne oraz występy kabaretowe.

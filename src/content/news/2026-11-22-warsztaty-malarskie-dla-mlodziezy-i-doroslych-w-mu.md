@@ -10,7 +10,7 @@ location: "Muzeum Śląskie, ul. T. Dobrowolskiego 1, Katowice"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8825"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie w Katowicach zaprasza młodzież oraz dorosłych na nowe warsztaty malarskie zatytułowane „De’VIA i ciało”. Spotkanie odbędzie się we wtorek, 2 grudnia 2026 roku, o godzinie 17:00.

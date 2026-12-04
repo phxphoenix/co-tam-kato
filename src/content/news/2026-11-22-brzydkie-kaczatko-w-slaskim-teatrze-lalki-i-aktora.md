@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-10 lat"
 sourceUrl: "https://ateneumteatr.pl/event/brzydkie-kaczatko-3-4-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-3/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W grudniu Śląski Teatr Lalki i Aktora Ateneum w Katowicach zaprezentuje na swojej scenie klasyczną baśń w nowej odsłonie. Spektakl „Brzydkie kaczątko”, inspirowany twórczością Hansa Christiana Andersena, rusza od 17 grudnia 2026 roku.

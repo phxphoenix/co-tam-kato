@@ -10,7 +10,7 @@ location: "Stadion Zimowy w Tychach"
 isAlert: false
 sourceUrl: "https://silesion.pl/21-kolejka-tauron-hokej-ligi-gks-tychy-13-wygrana-superpuchar/?utm_source=rss&utm_medium=rss&utm_campaign=21-kolejka-tauron-hokej-ligi-gks-tychy-13-wygrana-superpuchar"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Hokeiści GKS Tychy kontynuują znakomitą serię w TAURON Hokej Lidze. Po niedzielnym zwycięstwie 3:1 nad Zagłębiem Sosnowiec tyszanie zanotowali 13. wygraną z rzędu.

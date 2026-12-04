@@ -10,7 +10,7 @@ location: "Teatr Śląski w Katowicach"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/urodziny/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Teatr Śląski im. Stanisława Wyspiańskiego w Katowicach włączył do oficjalnego repertuaru premierowy tytuł „Urodziny”. Pierwszy pokaz zaplanowano na 19 lutego 2027 roku o godzinie 19:00 na Scenie Głównej.

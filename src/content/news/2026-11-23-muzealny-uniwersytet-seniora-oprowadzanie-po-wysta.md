@@ -10,7 +10,7 @@ location: "Muzeum Śląskie, Katowice"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8827"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W czwartek, 26 listopada 2026 roku o godzinie 11:00, w Muzeum Śląskim przy ul. T. Dobrowolskiego 1 w Katowicach odbędzie się kolejne spotkanie z cyklu Muzealny Uniwersytet Seniora.

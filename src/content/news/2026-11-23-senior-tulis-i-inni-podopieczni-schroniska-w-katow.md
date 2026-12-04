@@ -10,7 +10,7 @@ location: "Schronisko dla Bezdomnych Zwierząt w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/miasto/dabrowka-mala/Ma-13-lat-trudna-przeszlosc-za-soba-a-mimo-to-dzielnie-czeka-na-kochajacy-dom-Poznajcie-Tulisia-i-innych-podopiecznych-z-katowickiego-schroniska/idn:13750"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Schronisko dla Bezdomnych Zwierząt przypomina o podopiecznych, którzy szczególnie pilnie potrzebują odpowiedzialnych opiekunów. Wśród nich jest 13-letni maltańczyk Tuliś, który mimo trudnej przeszłości niezwykle lgnie do ludzi.

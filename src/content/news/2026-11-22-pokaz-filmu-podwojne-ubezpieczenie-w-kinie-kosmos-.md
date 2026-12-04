@@ -10,7 +10,7 @@ location: "Kino Kosmos, Sala Solaris, Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/podwojne-ubezpieczenie-festiwal-ars-cameralis/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W poniedziałek, 23 listopada 2026 roku o godzinie 17:30 w katowickim Kinie Kosmos odbędzie się wydarzenie specjalne organizowane we współpracy z 35. Festiwalem Ars Cameralis. W sali Solaris zaprezentowany zostanie klasyczny film noir „Podwójne ubezpieczenie” z 1944 roku w reżyserii Billy'ego Wildera.

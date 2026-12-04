@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla całych rodzin"
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/tychy-szykuja-sie-na-swieta-mikolajki-na-placu-baczynskiego-i-dekoracje-swiateczne-w-miescie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Tychy przygotowują się do wprowadzenia świątecznego klimatu. W niedzielę, 6 grudnia, na Placu Baczyńskiego zorganizowane zostaną miejskie Mikołajki, podczas których dzieci wraz z mieszkańcami uroczyście rozświetlą główną choinkę miejską.

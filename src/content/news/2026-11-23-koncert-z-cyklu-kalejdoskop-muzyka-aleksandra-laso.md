@@ -10,7 +10,7 @@ location: "NOSPR, Sala kameralna"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/kalejdoskop-36"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Narodowa Orkiestra Symfoniczna Polskiego Radia w Katowicach zaprasza na kolejną odsłonę cyklu edukacyjnego „Kalejdoskop / 75/50”. Koncert zaplanowano na środę, 25 listopada 2026 roku, o godzinie 09:30 w Sali kameralnej.

@@ -10,7 +10,7 @@ location: "Dworzec Autobusowy w Katowicach"
 isAlert: true
 sourceUrl: "https://silesion.pl/autobusy-katowice-krakow/?utm_source=rss&utm_medium=rss&utm_campaign=autobusy-katowice-krakow"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Pasażerowie regularnie podróżujący pomiędzy stolicami województw śląskiego i małopolskiego muszą przygotować się na duże zmiany. Znani prywatni przewoźnicy UniBus oraz Inter podjęli decyzję o zakończeniu obsługi trasy Katowice – Kraków wraz z końcem listopada 2026 roku.

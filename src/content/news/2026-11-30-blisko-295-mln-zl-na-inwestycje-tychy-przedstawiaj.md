@@ -10,7 +10,7 @@ location: "Urząd Miasta Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/projekt-budzetu-miasta-na-2027-rok"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Władze samorządowe Tychów opublikowały projekt budżetu miasta na 2027 rok. Dokument zakłada przeznaczenie blisko 295 mln zł na wydatki majątkowe i inwestycyjne, co stanowi wzrost o ponad 43 mln zł w porównaniu z rokiem poprzednim.

@@ -10,7 +10,7 @@ location: "Skrzyżowanie ul. Armii Krajowej i Szarych Szeregów, Katowice"
 isAlert: false
 sourceUrl: "https://silesion.pl/rondo-armii-krajowej-szarych-szeregow-stabika-przetarg-katowice/?utm_source=rss&utm_medium=rss&utm_campaign=rondo-armii-krajowej-szarych-szeregow-stabika-przetarg-katowice"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Szykuje się jedna z najważniejszych inwestycji drogowych w południowych dzielnicach Katowic. Miejski Zarząd Ulic i Mostów ogłosił przetarg na przebudowę skrzyżowania ulic Armii Krajowej oraz Szarych Szeregów.
