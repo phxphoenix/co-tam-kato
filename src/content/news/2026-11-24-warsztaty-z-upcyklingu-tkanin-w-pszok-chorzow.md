@@ -10,7 +10,7 @@ location: "PSZOK, ul. Kaliny 1, Chorzów"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/warsztaty-z-upcyklingu-tkanin-uszyj-swiateczne-prezenty-w-pszok"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od 10 do 13 grudnia w sali edukacyjnej chorzowskiego PSZOK-u odbędą się warsztaty z upcyklingu tkanin prowadzone przez Szymona Kota.

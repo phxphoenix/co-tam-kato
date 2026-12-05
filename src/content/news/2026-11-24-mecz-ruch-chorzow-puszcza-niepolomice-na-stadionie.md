@@ -10,7 +10,7 @@ location: "Stadion Śląski"
 isAlert: false
 sourceUrl: "https://superautostadionslaski.pl/wydarzenie/pilka-nozna-na-slaskim-ruch-chorzow-puszcza-niepolomice"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W mikołajkową niedzielę, 6 grudnia 2026 roku o godzinie 14:30, na legendarnej murawie Stadionu Śląskiego w Chorzowie odbędzie się kolejne emocjonujące starcie piłkarskie. Ruch Chorzów zmierzy się z zepołem Puszczy Niepołomice.

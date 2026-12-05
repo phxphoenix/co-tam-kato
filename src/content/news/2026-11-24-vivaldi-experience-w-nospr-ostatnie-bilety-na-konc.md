@@ -10,7 +10,7 @@ location: "NOSPR, Sala koncertowa"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/stanislaw-slowinski-infraart-chamber-orchestra-vivaldi-exper-3"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 12 grudnia 2026 roku o godzinie 12:00, w Sali Koncertowej NOSPR w Katowicach odbędzie się wyjątkowe wydarzenie muzyczne – „Vivaldi Experience”. Na scenie wystąpi ceniony skrzypek i kompozytor Stanisław Słowiński wraz z orkiestrą kameralną InfraArt Chamber Orchestra.

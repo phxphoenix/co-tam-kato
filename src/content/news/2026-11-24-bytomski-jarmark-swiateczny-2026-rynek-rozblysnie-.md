@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla całej rodziny"
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/bytomski-jarmark-swiateczny-2026-rynek-rozblysnie-juz-27-listopada"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na bytomskim Rynku stanęły już charakterystyczne drewniane domki handlowe oraz efektowne świąteczne iluminacje. W najbliższy piątek, 27 listopada, instalacje rozbłyśną pełnym blaskiem, oficjalnie inaugurując Bytomski Jarmark Świąteczny 2026.

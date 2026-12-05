@@ -10,7 +10,7 @@ location: "Hala MORiS, Chorzów"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/mobilne-centrum-demonstracyjne-w-chorzowie-bezplatne-warsztaty-resilience-2030"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 26 listopada przed halą MORiS w Chorzowie stanie Mobilne Centrum Demonstracyjne. Lokalni przedsiębiorcy mogą wziąć udział w bezpłatnych warsztatach „Resilience 2030”.

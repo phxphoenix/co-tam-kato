@@ -10,7 +10,7 @@ location: "skrzyżowanie ul. Szczecińskiej, Ściegiennego, Krzyżowej i Kotlarz
 isAlert: true
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/katowice-inwestuja-w-infrastrukture-drogowa-przebudowa-skrzyzowania-i-modernizacja-ul-okrzei"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W środę, 25 listopada, w Katowicach rozpoczyna się długo oczekiwana przebudowa skrzyżowania ulic Szczecińskiej, Ściegiennego, Krzyżowej oraz Kotlarza. Inwestycja o wartości ponad 2,6 mln zł ma na celu znaczącą poprawę bezpieczeństwa pieszych i płynności ruchu w tej części miasta.

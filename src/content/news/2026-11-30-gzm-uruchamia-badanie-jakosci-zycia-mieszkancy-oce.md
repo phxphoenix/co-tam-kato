@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/11/24/co-ulatwia-a-co-utrudnia-codzienne-zycie-w-metropolii-gzm-zapyta-mieszkancow/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia rozpoczyna kompleksowe badanie opinii publicznej poświęcone ocenie warunków życia w gminach wchodzących w skład związku. Celem inicjatywy jest zebranie bezpośrednich informacji od mieszkańców na temat transportu, ekologii i usług publicznych.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla rodzin"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/podroz-zimowa-od-banalu-do-arcydziela"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicka NOSPR zaprasza na wyjątkowe wydarzenie edukacyjne dla całych rodzin, zatytułowane „Podróż zimowa – od banału do arcydzieła”. Koncert odbędzie się 20 grudnia 2026 roku o godzinie 16:00 w Sali kameralnej.
