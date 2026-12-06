@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "od 4 lat"
 sourceUrl: "https://ateneumteatr.pl/event/kopciuszek-20-2-2-4-3-2-3-3-2-2-3-2-2-2-2-2-2-2-3-2-2-2-2/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Teatr Lalki i Aktora Ateneum prezentuje uwielbianą przez pokolenia opowieść o Kopciuszku. Spektakl zostanie wystawiony w piątek, 27 listopada, na scenie Filii „Dąb” MDK Koszutka przy ul. Krzyżowej 1 w Katowicach.

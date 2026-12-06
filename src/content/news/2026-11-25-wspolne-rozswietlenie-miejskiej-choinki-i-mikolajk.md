@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla całych rodzin"
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/chorzow-wspolnie-rozswietli-miejska-choinke-wyjatkowe-spotkanie-juz-6-grudnia"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 6 grudnia o godzinie 18:00, przed budynkiem Chorzowskiego Centrum Kultury odbędzie się tradycyjne rozświetlenie miejskiej choinki. Władze miasta serdecznie zapraszają mieszkańców do wspólnego dekorowania drzewka – warto przynieść własnoręcznie przygotowane ozdoby i bombki.

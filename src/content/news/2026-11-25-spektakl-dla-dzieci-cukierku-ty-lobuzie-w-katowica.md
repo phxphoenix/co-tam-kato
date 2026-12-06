@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "6-10 lat"
 sourceUrl: "https://pik.katowice.pl/cukierku-ty-lobuzie-spektakl-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już w niedzielę, 29 listopada 2026 roku o godzinie 12:00, najmłodsi mieszkańcy aglomeracji będą mieli okazję zobaczyć na żywo przygody psotnego kota Cukierka. Spektakl „Cukierku Ty Łobuzie!” powstał na podstawie bestsellerowej serii książek autorstwa Waldemara Cichonia.

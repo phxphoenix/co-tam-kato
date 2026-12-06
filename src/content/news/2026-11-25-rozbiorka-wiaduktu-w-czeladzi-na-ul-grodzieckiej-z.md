@@ -10,7 +10,7 @@ location: "ul. Grodziecka, Czeladź"
 isAlert: true
 sourceUrl: "https://silesion.pl/rozbiorka-wiaduktu-grodziecka-linie-43-88/?utm_source=rss&utm_medium=rss&utm_campaign=rozbiorka-wiaduktu-grodziecka-linie-43-88"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kierowcy oraz pasażerowie komunikacji miejskiej w Czeladzi muszą przygotować się na zmiany w organizacji ruchu. W czwartek, 26 listopada 2026 roku, rozpoczynają się prace związane z rozbiórką wiaduktu na ulicy Grodzieckiej.

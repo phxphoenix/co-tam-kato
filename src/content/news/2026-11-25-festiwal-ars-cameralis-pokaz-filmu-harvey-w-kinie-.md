@@ -10,7 +10,7 @@ location: "Kino Kosmos, Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/harvey-festiwal-ars-cameralis/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Trwający 35. Festiwal Ars Cameralis zaprasza kinomanów do Kina Kosmos w Katowicach. W środę, 25 listopada 2026 roku o godzinie 17:30 w sali Solaris wyświetlona zostanie amerykańska komedia filmowa z 1950 roku – „Harvey” w reżyserii Henry’ego Kostera.

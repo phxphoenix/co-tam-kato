@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/11/25/ai-w-administracji-publicznej-warsztaty-dla-pracownikow-urzedow-v-gzm/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia ogłosiła rozpoczęcie kompleksowego programu szkoleniowego pn. „Akademia Liderów Współpracy – AI w administracji publicznej”. Projekt skierowany jest do pracowników administracji samorządowej z terenu całej aglomeracji katowickiej.

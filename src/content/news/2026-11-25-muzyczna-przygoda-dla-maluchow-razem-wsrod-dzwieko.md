@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "0-3 lata"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/razem-wsrod-dzwiekow-7"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 28 listopada 2026 roku o godzinie 10:00, w Sali Kameralnej katowickiej siedziby NOSPR odbędzie się specjalne wydarzenie muzyczne skierowane do najmłodszych odbiorców. Koncert z cyklu „Razem wśród dźwięków” dedykowany jest maluchom w wieku od 7 miesięcy do 3 lat.

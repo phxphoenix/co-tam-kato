@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/juz-w-sobote-rusza-gliwicki-jarmark-bozonarodzeniowy"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Świąteczna Kraina Cudów w Gliwicach otwiera swoje bramy! W sobotę, 28 listopada, oficjalnie wystartuje Gliwicki Jarmark Bożonarodzeniowy. Wydarzenie zainauguruje Świąteczna Parada, która o godzinie 16:45 wyruszy spod Kościoła Wszystkich Świętych prosto na Rynek.

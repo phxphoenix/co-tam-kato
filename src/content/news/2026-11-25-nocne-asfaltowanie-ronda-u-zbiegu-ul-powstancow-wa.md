@@ -10,7 +10,7 @@ location: "Skrzyżowanie ul. Powstańców Warszawy i Orlickiego, Gliwice"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/nocne-asfaltowanie-ronda-przy-powstancow-warszawy-i-orlickiego-przejazd"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kierowców poruszających się po Gliwicach czekają nocne utrudnienia na skrzyżowaniu ulic Powstańców Warszawy i Orlickiego. W czwartek, 26 listopada, od godziny 19:00 rozpocznie się finałowy etap prac związanych z układaniem nawierzchni asfaltowej na budowanym rondzie.

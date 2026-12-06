@@ -10,7 +10,7 @@ location: "Kino Kosmos, Sala Solaris, Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/w-samo-poludnie-festiwal-ars-cameralis/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kino Kosmos w Katowicach zaprasza na wyjątkowy seans w ramach odbywającego się w regionie Festiwalu Ars Cameralis. W czwartek, 26 listopada o godzinie 17:30, w Sali Solaris wyemitowane zostanie arcydzieło światowej kinematografii – western „W samo południe” (High Noon) z 1952 roku w reżyserii Freda Zinnemanna.
