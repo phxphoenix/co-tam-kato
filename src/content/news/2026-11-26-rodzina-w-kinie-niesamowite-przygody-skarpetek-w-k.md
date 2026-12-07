@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-10 lat"
 sourceUrl: "https://kosmos.katowice.pl/repertuar/rodzina-w-kinie-niesamowite-przygody-skarpetek-4-do-robory/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 28 listopada 2026 roku o godzinie 13:00, katowickie Kino Kosmos w ramach cyklu „Rodzina w kinie” zaprasza na seans filmu „Niesamowite przygody skarpetek 4. Do roboty!” na Sali Solaris.

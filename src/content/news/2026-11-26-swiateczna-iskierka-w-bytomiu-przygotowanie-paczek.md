@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/swiateczna-iskierka-w-bytomiu-razem-przygotuja-prezenty-dla-pacjentow-onkologicznych"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Wzruszająca inicjatywa powraca do Bytomia. We wtorek, 1 grudnia 2026 roku, w godzinach od 16:00 odbędzie się kolejna odsłona akcji Świąteczna Iskierka.

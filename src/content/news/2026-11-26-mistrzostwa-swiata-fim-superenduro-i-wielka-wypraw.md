@@ -10,7 +10,7 @@ location: "PreZero Arena Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/node/63749"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już 5 grudnia 2026 roku fani sportów motorowych będą mieli okazję podziwiać zmmagania najlepszych zawodników świata podczas Mistrzostw Świata FIM SuperEnduro w Gliwicach.

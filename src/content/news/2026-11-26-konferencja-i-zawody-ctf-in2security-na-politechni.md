@@ -10,7 +10,7 @@ location: "Wydział Automatyki, Elektroniki i Informatyki Politechniki Śląskie
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/pasjonaci-cyberbezpieczenstwa-zgloscie-sie-na-konferencje-in2security"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już 12 grudnia 2026 roku w aulach Wydziału Automatyki, Elektroniki i Informatyki Politechniki Śląskiej odbędzie się czwarta edycja In2Security – największego bezpłatnego wydarzenia poświęconego cyberbezpieczeństwu w regionie. Organizatorem jest Studenckie Koło Naukowe SecFault.

@@ -10,7 +10,7 @@ location: "Chorzów - Klimzowiec"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/swiateczna-magia-w-chorzowie-pierwszy-jarmark-juz-w-ten-weekend"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę 28 listopada na chorzowskim Klimzowcu wystartuje pierwszy z tegorocznych Chorzowskich Jarmarków Bożonarodzeniowych. Dwudniowe wydarzenie przyniesie mieszkańcom moc świątecznych atrakcji.

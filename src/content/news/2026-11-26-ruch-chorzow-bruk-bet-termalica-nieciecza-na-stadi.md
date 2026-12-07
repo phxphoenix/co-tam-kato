@@ -10,7 +10,7 @@ location: "Stadion Śląski, Chorzów"
 isAlert: false
 sourceUrl: "https://superautostadionslaski.pl/wydarzenie/pilka-nozna-na-slaskim-ruch-chorzow-bruk-bet-termalica-nieciecza-1"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 12 grudnia 2026 roku o godzinie 15:30, na Stadionie Śląskim w Chorzowie odbędzie się ciekawie zapowiadające się spotkanie piłkarskie.

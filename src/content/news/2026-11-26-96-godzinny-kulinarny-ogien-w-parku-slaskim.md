@@ -10,7 +10,7 @@ location: "TAURON Park Śląski"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/96-godzin-gotowania-bez-przerwy-kulinarny-ogien-rozpali-park-slaski"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już na początku grudnia TAURON Park Śląski stanie się areną wyjątkowego wydarzenia gastronomicznego. Od 1 do 5 grudnia 2026 roku kucharze będą gotować przez okrągłe 96 godzin bez przerwy.

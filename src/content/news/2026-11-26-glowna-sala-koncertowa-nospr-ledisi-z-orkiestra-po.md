@@ -10,7 +10,7 @@ location: "NOSPR Katowice, Sala Koncertowa"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/ledisi-and-narodowa-orkiestra-symfoniczna-polskiego-radia-po-2"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już 28 listopada 2026 roku o godzinie 20:00 w Sali Koncertowej katowickiej NOSPR odbędzie się niezwykłe wydarzenie muzyczne. Na scenie pojawią się znakomita wokalistka Ledisi oraz Narodowa Orkiestra Symfoniczna Polskiego Radia, nad którą kierownictwo muzyczne i batutę przejmie Adam Sztaba.
