@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "od 7 lat"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/audycje-organowe-2"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Narodowa Orkiestra Symfoniczna Polskiego Radia w Katowicach zaprasza na edukacyjne spotkanie poświęcone jednemu z największych instrumentów – organom. Wydarzenie z cyklu „Organowe brzmienia” odbędzie się 30 listopada 2026 roku o godz. 09:30 w Sali Koncertowej.

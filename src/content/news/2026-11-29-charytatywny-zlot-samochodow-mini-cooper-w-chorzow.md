@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/male-samochody-wielkie-serca-wyjatkowy-zlot-w-chorzowie-batorym"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 28 listopada pod halą MORiS w Chorzowie Batorym odbył się zlot MINI Cooper Spot Silesia. Uczestnicy wydarzenia przejechali kolumną z Katowic do Chorzowa.

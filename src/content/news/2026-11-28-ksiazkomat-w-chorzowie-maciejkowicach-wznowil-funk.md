@@ -10,7 +10,7 @@ location: "ul. Główna 21, Chorzów"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/dobra-wiadomosc-dla-czytelnikow-ksiazkomat-w-maciejkowicach-wraca-do-dzialania"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miejska Biblioteka Publiczna w Chorzowie poinformowała o ponownym uruchomieniu książkomatu w dzielnicy Maciejkowice. Urządzenie znajduje się na tarasie wejściowym Zespołu Szkolno-Przedszkolnego nr 3 przy ul. Głównej 21.

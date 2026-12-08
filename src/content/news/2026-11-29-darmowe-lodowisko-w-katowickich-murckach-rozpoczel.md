@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/lodowisko-w-murckach-otwiera-sie-27-listopada-o-jego-budowe-zabiegal-byly-hokeista"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od piątku, 27 listopada działa plenerowe lodowisko w Parku Murckowskim przy ul. Bielskiej w Katowicach. Obiekt jest ogólnodostępny, a wstęp na taflę całkowicie bezpłatny.

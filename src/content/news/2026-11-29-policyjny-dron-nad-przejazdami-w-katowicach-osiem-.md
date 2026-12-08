@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: true
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/dron-nad-torami-w-katowicach-policjanci-zatrzymali-osiem-praw-jazdy"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Funkcjonariusze Wydziału Ruchu Drogowego Komendy Miejskiej Policji w Katowicach przeprowadzili wzmożone działania kontrolne pod nazwą „Bezpieczny przejazd kolejowy”. Do monitorowania zachowań kierowców i pieszych wykorzystano policyjny dron.

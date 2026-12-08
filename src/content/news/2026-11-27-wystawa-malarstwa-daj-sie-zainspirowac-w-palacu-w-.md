@@ -10,7 +10,7 @@ location: "Pałac w Miechowicach, Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/daj-sie-zainspirowac-malarska-wystawa-w-palacu-w-miechowicach"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W środę, 2 grudnia 2026 roku o godzinie 18:00, w Pałacu w Miechowicach odbędzie się wernisaż wystawy malarskiej zatytułowanej „Daj się zainspirować”. Swoje prace zaprezentuje nieformalna grupa ponad dwudziestu lokalnych twórców.

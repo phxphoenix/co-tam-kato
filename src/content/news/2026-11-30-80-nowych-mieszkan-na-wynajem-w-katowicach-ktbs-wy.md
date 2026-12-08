@@ -10,7 +10,7 @@ location: "ul. Kossutha 11, Katowice"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/nowe-mieszkania-na-wynajem-w-katowicach-ktbs-wybralo-wykonawce-inwestycji"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Towarzystwo Budownictwa Społecznego rozstrzygnęło przetarg na budowę nowego budynku mieszkalno-usługowego przy ul. Kossutha 11 na osiedlu Witosa. Wykonawcą prac została firma RE-Bau Sp. z o.o.
