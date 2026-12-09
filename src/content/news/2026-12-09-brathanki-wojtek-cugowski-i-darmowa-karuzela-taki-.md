@@ -11,7 +11,8 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/brathanki-wojtek-cugowski-i-darmowa-karuzela-tak-bedzie-wygladal-jarmark-w-tychach"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Tychy szykują się na niezapomniany, świąteczny weekend. Już w najbliższy piątek na mieszkańców czeka bogaty program pełen atrakcji muzycznych i rekreacyjnych na świeżym powietrzu.
