@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "7-12 lat"
 sourceUrl: "https://kosmos.katowice.pl/repertuar/rodzina-w-kinie-mistrzynie-warsztaty/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 29 listopada o godz. 15:00, w Kinie Kosmos w Katowicach odbędzie się kolejne spotkanie z popularnego cyklu „RODZINA W KINIE”. Młodzi widzowie wraz z opiekunami będą mogli obejrzeć inspirujący film „Mistrzynie” w reżyserii Soleen Yusef.

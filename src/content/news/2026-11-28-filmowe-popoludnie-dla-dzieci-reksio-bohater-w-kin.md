@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-9 lat"
 sourceUrl: "https://kosmos.katowice.pl/repertuar/filmowe-popoludnie-dla-dzieci-reksio-bohater/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Kino Kosmos przygotowało wyjątkową propozycję dla najmłodszych kinomanów. W najbliższą niedzielę, 29 listopada 2026 roku o godzinie 14:00, na sali Nostromo odbędzie się seans w ramach cyklu „Filmowe popołudnie dla dzieci” zatytułowany „Reksio bohater”.

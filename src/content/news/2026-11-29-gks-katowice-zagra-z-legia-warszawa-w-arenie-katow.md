@@ -10,7 +10,7 @@ location: "Arena Katowice"
 isAlert: false
 sourceUrl: "https://silesion.pl/slask-wroclaw-gks-katowice-0-3-relacja/?utm_source=rss&utm_medium=rss&utm_campaign=slask-wroclaw-gks-katowice-0-3-relacja"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicka GieKSa udanie powróciła na zwycięską ścieżkę w rozgrywkach ligowych, pokonując na wyjeździe Śląsk Wrocław 3:0. Drużyna trenera Rafała Góraka zaprezentowała skuteczną grę i pewnie zgarnęła komplet punktów.

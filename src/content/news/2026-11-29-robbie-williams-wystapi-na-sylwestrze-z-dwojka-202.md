@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/kultura-i-rozrywka/Robbie-Williams-wystapi-w-Katowicach-Swiatowa-gwiazda-na-Sylwestrze-z-Dwojka-2026/idn:13797"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Telewizja Polska oficjalnie potwierdziła udział jednej z największych gwiazd światowej muzyki rozrywkowej podczas tegorocznej imprezy sylwestrowej w Katowicach. Podczas „Sylwestra z Dwójką 2026” na scenie wystąpi Robbie Williams.
