@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-8 lat"
 sourceUrl: "https://pik.katowice.pl/bajkomat-spektakl-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Do Katowic nadchodzi pełen humoru i piosenek spektakl familijny „Bajkomat”. Tytułowe urządzenie to tajemniczy automat, który po uruchomieniu serwuje najmłodszym widzom interaktywne opowieści teatralne.

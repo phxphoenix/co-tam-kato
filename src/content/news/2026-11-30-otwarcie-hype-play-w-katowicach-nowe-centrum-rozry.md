@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-15 lat"
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Hype-Play-w-Katowicach-Nowe-centrum-rozrywki-nie-tylko-dla-najmlodszych-Zdjecia/idn:13790"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na rozrywkowej mapie Katowic pojawił się nowy obiekt skierowany do dzieci, młodzieży oraz całych rodzin. Centrum Hype Play oferuje różnorodne strefy aktywności dostosowane do odmiennych grup wiekowych.

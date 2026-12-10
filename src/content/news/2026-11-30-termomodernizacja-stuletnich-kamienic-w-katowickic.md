@@ -10,7 +10,7 @@ location: "Katowice, Szopienice-Burowiec"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Ponad-100-letnie-kamienice-w-Szopienicach-odzyskuja-dawny-blask-Zdjecia/idn:13791"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowice kontynuują program modernizacji energetycznej zasobów komunalnych. Katowickie Inwestycje S.A. prowadzą kompleksowe prace termomodernizacyjne przy ponad 100-letnich budynkach miejskich zlokalizowanych przy ul. 11 Listopada 6 i 8 w Szopienicach-Burowcu.

@@ -10,7 +10,7 @@ location: "ul. Warszawska 66, Katowice"
 isAlert: false
 sourceUrl: "https://silesion.pl/dzien-otwarty-kamienica-dudy-gracza-2-katowice/?utm_source=rss&utm_medium=rss&utm_campaign=dzien-otwarty-kamienica-dudy-gracza-2-katowice"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zabytkowa kamienica z charakterystyczną wieżyczką przy ul. Warszawskiej 66 w Katowicach przechodzi kompleksową odnowę. W weekend 12 i 13 grudnia 2026 roku zorganizowany zostanie dzień otwarty, podczas którego odwiedzający będą mogli zobaczyć efekty prac renowacyjnych.
