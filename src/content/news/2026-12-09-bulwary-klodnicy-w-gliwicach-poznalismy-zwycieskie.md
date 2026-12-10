@@ -10,7 +10,8 @@ location: "Bulwary Kłodnicy, Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/miasto/bulwary-klodnicy-poznalismy-najlepsze-koncepcje"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Sąd Konkursowy rozstrzygnął urbanistyczno-architektoniczny konkurs na koncepcję Bulwarów Kłodnicy w Gliwicach. Pierwszą nagrodę przyznano zespołowi pod kierownictwem Kamili Rogaczewskiej za spójną wizję łączenia funkcji ekologicznych z rekreacyjnymi na odcinku 14 kilometrów doliny rzeki.
