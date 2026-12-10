@@ -10,7 +10,8 @@ location: "ul. Portowa i Chorzowska, Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/gliwice-i-pkp-sa-sprawdza-jak-wykorzystac-tereny-przy-portowej-i"
 aiGenerated: true
-archived: false
+archived: true
+manualOverride: false
 ---
 
 Samorząd Gliwic oraz Polskie Koleje Państwowe S.A. podpisały ramowe porozumienie dotyczące wspólnej analizy zagospodarowania obszarów kolejowych i pokolejowych przy ul. Portowej oraz ul. Chorzowskiej w Gliwicach.
