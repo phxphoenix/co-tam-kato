@@ -10,7 +10,7 @@ location: "Sieć tramwajowa GZM"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/11/30/zolte-tramwaje-wyjezdzaja-na-tory-gornoslasko-zaglebiowskiej-metropolii/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 30 listopada na tory Górnośląsko-Zagłębiowskiej Metropolii wyjechał pierwszy żółty tramwaj PESA Twist. Jest to jeden z 40 nowych pojazdów zamówionych przez spółkę Tramwaje Śląskie. Debit tego wagonu rozpoczyna proces ujednolicania barw floty tramwajowej, która docelowo przyjmie charakterystyczny żółty kolor systemu Transport GZM.

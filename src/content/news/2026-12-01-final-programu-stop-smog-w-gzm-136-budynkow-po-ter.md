@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/11/30/stop-smog-w-gzm-zakonczony-136-budynkow-objetych-inwestycjami-na-rzecz-czystszego-powietrza/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia podsumowała program STOP SMOG, którego celem była poprawa jakości powietrza oraz efektywności energetycznej budynków jednorodzinnych. Całkowity budżet przedsięwzięcia przekroczył 15 milionów złotych.
