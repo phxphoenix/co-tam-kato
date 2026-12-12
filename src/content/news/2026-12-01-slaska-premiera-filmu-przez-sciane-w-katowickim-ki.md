@@ -10,7 +10,7 @@ location: "Kino Kosmos, Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/pezez-sciane-slaska-premiera/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W środę, 2 grudnia 2026 roku o godzinie 18:30, w sali Nostromo Kina Kosmos w Katowicach odbędzie się śląska premiera filmu „Przez ścianę” w reżyserii Macieja Sobieszczańskiego.

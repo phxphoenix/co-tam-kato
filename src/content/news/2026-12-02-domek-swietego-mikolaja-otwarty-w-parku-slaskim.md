@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-12 lat"
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/domek-swietego-mikolaja-znow-otwarty-szesc-dni-swiatecznych-spotkan-w-chorzowie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od wtorku, 1 grudnia 2026 roku w TAURON Parku Śląskim w Chorzowie działa reaktywowany Domek Świętego Mikołaja. Świąteczna przestrzeń ugości dzieci oraz ich rodziny do niedzieli, 6 grudnia.

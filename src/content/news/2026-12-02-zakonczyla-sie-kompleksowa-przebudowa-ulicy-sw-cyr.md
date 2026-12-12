@@ -10,7 +10,7 @@ location: "Bytom, ul. św. Cyryla i Metodego"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/przebudowa-ulicy-sw-cyryla-i-metodego-zakonczona-inwestycja-kosztowala-blisko-128-mln-zl"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Bytomiu oficjalnie odebrano prace związane z przebudową ulicy św. Cyryla i Metodego. Całkowita wartość przeprowadzonej inwestycji drogowo-infrastrukturalnej wyniosła niemal 12,8 mln zł.

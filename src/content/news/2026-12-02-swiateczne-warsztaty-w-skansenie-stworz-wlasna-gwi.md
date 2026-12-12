@@ -10,7 +10,7 @@ location: "Muzeum „Górnośląski Park Etnograficzny w Chorzowie”"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/stworz-wlasna-gwiazde-betlejemska-skansen-zaprasza-na-swiateczne-warsztaty"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum „Górnośląski Park Etnograficzny w Chorzowie” organizuje kameralne warsztaty rękodzielnicze z tworzenia tradycyjnych ozdób bożonarodzeniowych. Spotkanie odbędzie się w piątek, 11 grudnia 2026 roku.
