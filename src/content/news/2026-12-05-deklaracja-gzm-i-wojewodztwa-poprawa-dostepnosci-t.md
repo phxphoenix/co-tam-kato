@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/02/transport-publiczny-jeszcze-bardziej-dostepny/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia oraz Województwo Śląskie połączyły siły na rzecz zwiększania dostępności transportu zbiorowego w regionie. Celem podpisanego porozumienia jest systematyczna identyfikacja barier w autobusach, tramwajach i pociągach oraz wdrażanie udogodnień dla pasażerów ze szczególnymi potrzebami.

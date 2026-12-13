@@ -10,7 +10,7 @@ location: "Rynek w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/barborka-dla-wszystkich-w-bytomiu-gornicze-tradycje-i-atrakcje-na-rynku"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Bytomiu trwają obchody tradycyjnego święta górniczego pod hasłem „Barbórka dla wszystkich – tradycja, która łączy”. W sobotę, 5 grudnia, w ramach Bytomskiego Jarmarku Świątecznego przygotowano specjalne atrakcje dla mieszkańców i gości.

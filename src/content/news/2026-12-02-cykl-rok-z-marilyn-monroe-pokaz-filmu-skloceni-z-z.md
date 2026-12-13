@@ -10,7 +10,7 @@ location: "Kino Kosmos, Sala Nostromo"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/rok-z-marilyn-monroe-skloceni-z-zyciem/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W czwartek, 3 grudnia 2026 roku o godzinie 18:00 w katowickim Kinie Kosmos (ul. Sokolska 66) zaplanowano specjalny pokaz klasyki kina amerykańskiego – filmu „Skłóceni z życiem” (The Misfits) w reżyserii Johna Hustona.

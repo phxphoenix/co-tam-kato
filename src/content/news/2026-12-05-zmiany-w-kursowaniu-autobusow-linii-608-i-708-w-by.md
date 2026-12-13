@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/zmiany-w-komunikacji-miejskiej-w-bytomiu-autobusy-608-i-708-pojada-inaczej"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zarząd Transportu Metropolitalnego ogłosił wprowadzenie zmian w funkcjonowaniu komunikacji miejskiej łączącej Bytom z Radzionkowem. Od soboty, 5 grudnia 2026 roku, modyfikacji ulegną trasy przejazdu oraz rozkłady jazdy autobusów linii 608 i 708.
