@@ -10,7 +10,7 @@ location: "KWK Wujek, Katowice"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/03/kolejny-krok-do-powstania-centrum-technologii-kosmicznych-na-terenie-kwk-wujek/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia podjęła kolejne kroki w celu zagospodarowania poprzemysłowych terenów dawnej kopalni Wujek w Katowicach. Zlecono przygotowanie szczegółowej analizy technicznej dotyczącej powstania tam Centrum Technologii Kosmicznych.

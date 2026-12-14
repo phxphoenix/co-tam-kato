@@ -10,7 +10,7 @@ location: "Kino Kosmos, Sala Solaris"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/sekrety-i-klamstwa-teleskop/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miłośnicy ambitnego kina autorskiego mogą wziąć udział w kolejnej odsłonie cyklu „Teleskop” w katowickim Kinie Kosmos przy ul. Sokolskiej 66. W piątek, 4 grudnia 2026 roku o godzinie 17:45 w sali Solaris odbędzie się pokaz filmu „Sekrety i kłamstwa” w reżyserii Mike'a Leigh.

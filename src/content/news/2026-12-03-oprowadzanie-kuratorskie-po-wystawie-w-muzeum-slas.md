@@ -10,7 +10,7 @@ location: "Muzeum Śląskie w Katowicach (ul. T. Dobrowolskiego 1)"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8821"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W piątek, 4 grudnia 2026 roku o godzinie 17:30, Muzeum Śląskie w Katowicach organizuje specjalne oprowadzanie kuratorskie. Dominika Szczech przybliży zwiedzającym kulisy powstania oraz tematykę wystawy „Nie jestem w stanie napisać, kto jest na tym zdjęciu”.

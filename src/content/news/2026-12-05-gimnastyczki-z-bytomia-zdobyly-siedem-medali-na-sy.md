@@ -10,7 +10,7 @@ location: "Hala Sportowa w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/gimnastyczki-z-bytomia-zdobyly-4-zlote-medale-na-turnieju-symfonia-cup"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Młode reprezentantki klubu UKS Silesia Złota Perła Bytom odnotowały spektakularny sukces podczas ogólnopolskiego turnieju gimnastyki artystycznej Symfonia Cup. Bytomianki siedmiokrotnie stawały na podium zawodów.

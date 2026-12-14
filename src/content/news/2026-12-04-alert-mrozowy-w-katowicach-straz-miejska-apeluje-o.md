@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: true
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/straz-miejska-w-katowicach-apeluje-o-czujnosc-w-regionie-mozliwe-17-st-c"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W związku z nadchodzącą falą silnych mrozów i prognozowanymi spadkami temperatur sięgającymi nawet -17°C w aglomeracji katowickiej, Straż Miejska w Katowicach apeluje do mieszkańców o szczególną czujność i reagowanie na los osób bezdomnych oraz nieporadnych życiowo.
