@@ -10,7 +10,7 @@ location: "Hala Sportowa Bytom-Szombierki"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/w-bytomiu-wystapi-ponad-400-gimnastyczek-wstep-na-zawody-jest-bezplatny"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Hala Sportowa w bytomskich Szombierkach stanie się miejscem zmagań ponad 400 zawodniczek podczas turnieju Aurora Rhythmic Gymnastics Championships 2026. Rywalizacja obejmie układy indywidualne oraz zbiorowe z rekwizytami.

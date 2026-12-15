@@ -10,7 +10,7 @@ location: "Wiadukt S86 / ul. Borki, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Wyburza-wiadukty-nad-ul-Borki-w-Katowicach-i-postawia-nowy-Jest-6-chetnych-firm-Zdjecia/idn:13590"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicki oddział Generalnej Dyrekcji Dróg Krajowych i Autostrad poinformował o otwarciu ofert na zaprojektowanie i przebudowę wiaduktów w ciągu trasy S86 nad ulicą Borki w Katowicach. W przetargu wpłynęło 6 propozycji od firm wykonawczych, które są obecnie weryfikowane pod kątem formalnym i cenowym.

@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/mikolajki-na-lyzwach-lodowisko-w-parku-kachla-rusza-6-grudnia"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Bytom inauguruje zimowy sezon rekreacyjny. W niedzielę 6 grudnia oficjalnie rusza lodowisko plenerowe położone w Parku Kachla, serwujące mikołajkową zabawę na łyżwach dla całych rodzin.

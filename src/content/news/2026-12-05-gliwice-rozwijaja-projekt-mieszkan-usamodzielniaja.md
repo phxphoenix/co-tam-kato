@@ -10,7 +10,7 @@ location: "Gliwice, ul. Liliowa"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/mieszkania-usamodzielniajace-wsparcie-dla-osob-z-niepelnosprawnosciami"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miasto Gliwice wraz z Gliwickim Zakładem Aktywności Zawodowej podsumowały dwa lata funkcjonowania pionierskiego programu mieszkań usamodzielniających przy ul. Liliowej na osiedlu Trynek. Dwa w pełni wyposażone i dostosowane lokale zapewniają niepełnosprawnym pracownikom wsparcie asystentów w nauce samodzielnego gospodarowania i integracji społecznej.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i rodzin"
 sourceUrl: "https://silesion.pl/mikolajobus-6-grudnia-start-w-nakle-slaskim-potem-tarnowskie-gory/?utm_source=rss&utm_medium=rss&utm_campaign=mikolajobus-6-grudnia-start-w-nakle-slaskim-potem-tarnowskie-gory"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Przewoźnik PKM Świerklaniec we współpracy z inicjatywą Dzieło Świętego Mikołaja organizuje przejazd świątecznego Mikołajobusa. Wydarzenie odbędzie się w niedzielę, 6 grudnia 2026 roku.

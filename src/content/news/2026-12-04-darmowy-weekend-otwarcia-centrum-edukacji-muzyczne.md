@@ -10,7 +10,7 @@ location: "Dom Kilara (ul. Kościuszki 165, Katowice)"
 isAlert: false
 sourceUrl: "https://silesion.pl/dom-kilara-katowice-otwarcie-zwiedzanie/?utm_source=rss&utm_medium=rss&utm_campaign=dom-kilara-katowice-otwarcie-zwiedzanie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zabytkowa willa przy ul. Kościuszki 165 w Katowicach, w której przez lata mieszkał i tworzył wybitny kompozytor Wojciech Kilar, rozpoczyna działalność jako Centrum Edukacji Muzycznej – Dom Kilara. Nowa placówka łączy przestrzeń muzealną z nowatorską ekspozycją interaktywną.

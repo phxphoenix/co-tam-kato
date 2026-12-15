@@ -10,7 +10,7 @@ location: "Katowice, ul. Mickiewicza"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/pozar-targowiska-w-katowicach-jest-akt-oskarzenia-przeciwko-23-latkowi-z-zabrza"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Prokuratura skierowała akt oskarżenia przeciwko 23-letniemu mieszkańcowi Zabrza, podejrzanemu o wywołanie pożaru targowiska miejskiego przy ul. Mickiewicza w Katowicach. W wyniku zdarzenia doszczętnie spłonęło 15 stoisk handlowych.

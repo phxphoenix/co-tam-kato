@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i młodzieży"
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/sportowe-mikolajki-w-tychach-na-dzieci-czek-30-metrowy-tor-przeszkod"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Hala Sportowa przy al. Piłsudskiego 20 w Tychach zamieni się w mikołajkową strefę aktywnej zabawy. Główną atrakcją wydarzenia będzie gigantyczny, 30-metrowy dmuchany tor przeszkód przeznaczony dla dzieci i młodzieży.

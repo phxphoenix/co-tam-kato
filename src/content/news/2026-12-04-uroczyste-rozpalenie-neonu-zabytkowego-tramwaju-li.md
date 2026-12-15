@@ -10,7 +10,7 @@ location: "ul. Piekarska 29, Bytom"
 isAlert: false
 sourceUrl: "https://silesion.pl/neon-tramwaj-linii-38-bytom-piekarska/?utm_source=rss&utm_medium=rss&utm_campaign=neon-tramwaj-linii-38-bytom-piekarska"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na elewacji kamienicy przy ulicy Piekarskiej 29 w Bytomiu powstała nowa instalacja świetlna przedstawiająca obrys zabytkowego tramwaju linii 38. Wydarzenie symbolicznie upamiętnia słynną bytomską linię tramwajową.

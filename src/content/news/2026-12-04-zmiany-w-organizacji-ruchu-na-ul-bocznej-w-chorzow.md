@@ -10,7 +10,7 @@ location: "ul. Boczna, Chorzów"
 isAlert: true
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/weekendowe-utrudnienia-w-chorzowie-zmiany-w-ruchu-w-zwiazku-z-jarmarkiem"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miejski Zarząd Ulic i Mostów w Chorzowie informuje o wprowadzanych ograniczeniach w ruchu drogowym na ulicy Bocznej w dniach 5 i 6 grudnia 2026 roku. Zmiany są podyktowane organizacją miejskiego Jarmarku Bożonarodzeniowego.

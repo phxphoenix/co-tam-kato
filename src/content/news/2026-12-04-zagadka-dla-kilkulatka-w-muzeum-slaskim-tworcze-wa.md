@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-5 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8822"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie w Katowicach zaprasza dzieci w wieku od 3 do 5 lat wraz z opiekunami na warsztaty z cyklu „Zagadka dla kilkulatka”. Zajęcia łączą zwiedzanie ekspozycji muzealnych z zabawkami i twórczymi zadaniami plastycznymi.

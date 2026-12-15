@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-16 lat"
 sourceUrl: "https://silesion.pl/koleje-slaskie-bilet-za-1-zl-mikolajki-dzieci/?utm_source=rss&utm_medium=rss&utm_campaign=koleje-slaskie-bilet-za-1-zl-mikolajki-dzieci"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Z okazji Mikołajek Koleje Śląskie przygotowały specjalną ofertę promocyjną pod hasłem „Koleją do Mikołaja”. W niedzielę, 6 grudnia 2026 roku, dzieci oraz młodzież w wieku od 4 do 16 lat będą mogły podróżować wszystkimi regularnymi pociągami przewoźnika za symboliczne 1 zł.

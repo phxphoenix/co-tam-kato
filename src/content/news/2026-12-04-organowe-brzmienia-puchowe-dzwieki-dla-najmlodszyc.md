@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "6 mies. - 3 lata"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/audycje-organowe-3"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Narodowa Orkiestra Symfoniczna Polskiego Radia w Katowicach zaprasza najmłodszych melomanów na warsztaty z cyklu Organowe brzmienia – „Puchowe dźwięki”. Wydarzenie skierowane jest do dzieci w wieku od 6 miesięcy do 3 lat wraz z opiekunami i skupia się na łagodnym wprowadzaniu maluchów w świat brzmień monumentalnych organów.
