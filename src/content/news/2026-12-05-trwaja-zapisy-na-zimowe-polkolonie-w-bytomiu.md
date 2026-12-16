@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dzieci i młodzież"
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/zimowe-polkolonie-w-bytomiu-w-planie-zabytkowa-kopalnia-srebra-i-funzeum"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Młodzieżowy Dom Kultury nr 2 w Bytomiu przygotował ofertę zimowego wypoczynku dla dzieci. Półkolonie zaplanowano w dwóch turnusach: 18–22 stycznia oraz 25–29 stycznia 2027 roku.

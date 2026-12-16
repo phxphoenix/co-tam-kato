@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/mikolaj-juz-puka-do-bram-spotkacie-go-na-rynku-nie-koniec-atrakcji"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W ramach Gliwickiego Jarmarku Bożonarodzeniowego od piątku do niedzieli (4–6 grudnia) zaplanowano specjalny program dla rodzin. W piątek od 12.00 w Domku Świętego Mikołaja ruszą warsztaty dekorowania ciasteczek i ozdób, a także spotkanie z piłkarzami Piasta Gliwice i licytacja na rzecz schroniska dla zwierząt.

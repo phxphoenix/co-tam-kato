@@ -10,7 +10,7 @@ location: "Teatr Śląski - Duża Scena, Katowice"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/w-80-dni-dookola-swiata/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na Dużej Scenie Teatru Śląskiego w Katowicach zostanie zaprezentowany spektakl familijny „W 80 dni dookoła świata. Tam i z powrotem”. Najbliższy pokaz zaplanowano na sobotę, 5 grudnia 2026 roku o godzinie 17:00 (kolejny termin to niedziela, 6 grudnia).

@@ -10,7 +10,7 @@ location: "Katowice, ul. Morawa 28"
 isAlert: true
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Mieszkancy-kamienicy-w-Szopienicach-bez-ogrzewania-Oswiadczenie-Urzedu-Miasta-Katowice/idn:13848"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Katowicach-Szopienicach doszło do kryzysowej sytuacji w prywatnym budynku mieszkalnym przy ulicy Morawa 28. W wyniku zaległości płatniczych właściciela nieruchomości mieszkańcom zostało odcięte ogrzewanie w okresie zimowym.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-8 lat"
 sourceUrl: "https://kosmos.katowice.pl/repertuar/rodzina-w-kinie-pikkuli-i-swiateczny-renifer-mikolajki/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Kino Kosmos przygotowało mikołajkową prośbę filmową dla najmłodszych widzów. W niedzielę, 6 grudnia 2026 roku o godzinie 15:00 w sali Solaris wyświetlony zostanie animowany film „Pikkuli i Świąteczny Renifer”.
