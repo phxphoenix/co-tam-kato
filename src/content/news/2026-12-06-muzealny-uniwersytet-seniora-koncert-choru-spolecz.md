@@ -10,7 +10,7 @@ location: "Muzeum Śląskie w Katowicach"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8828"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie przy ul. T. Dobrowolskiego 1 organizuje kolejne wydarzenie z cyklu „Muzealny Uniwersytet Seniora. Artystyczne spotkania”. W czwartek, 10 grudnia 2026 roku, o godzinie 17:30 odbędzie się koncert Otwartego Chóru Społecznego „Melodie stąd i nie stąd”.

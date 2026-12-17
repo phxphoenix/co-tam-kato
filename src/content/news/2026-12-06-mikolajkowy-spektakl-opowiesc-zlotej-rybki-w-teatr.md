@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-9 lat"
 sourceUrl: "https://ateneumteatr.pl/event/opowiesc-o-zlotej-rybce-prapremiera-2-2-2-2-2-2-2-2-2-2-2/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Teatr Lalki i Aktora Ateneum w Katowicach przygotował mikołajkową propozycję dla najmłodszych widzów. W niedzielę, 6 grudnia 2026 roku, na Scenie Ateneum przy ul. Św. Jana 10 zagrany zostanie spektakl „Opowieść Złotej Rybki”.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-10 lat"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/spacer-dzwiekowy-i-miniwarsztaty-dyrygenckie-z-bebokiem-fici-3"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Siedziba Narodowej Orkiestry Symfonicznej Polskiego Radia w Katowicach otworzy się na nietypowych gości. 8 grudnia o godzinie 9:00 odbędzie się spacer dźwiękowy połączony z miniwarsztatami dyrygenckimi.

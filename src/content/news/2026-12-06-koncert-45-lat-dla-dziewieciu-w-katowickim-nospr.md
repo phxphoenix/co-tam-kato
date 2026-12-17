@@ -10,7 +10,7 @@ location: "NOSPR Katowice, Sala koncertowa"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/45-lat-dla-dziewieciu"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W katowickiej siedzibie Narodowej Orkiestry Symfonicznej Polskiego Radia odbędzie się wyjątkowe wydarzenie muzyczne zatytułowane „45 lat dla Dziewięciu”. Koncert zaplanowano na poniedziałek, 7 grudnia 2026 roku, o godzinie 18:00 w Sali Koncertowej.

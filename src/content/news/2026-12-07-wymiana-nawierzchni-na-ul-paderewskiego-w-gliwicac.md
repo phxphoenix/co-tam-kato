@@ -10,7 +10,7 @@ location: "ul. Paderewskiego, Gliwice"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/podsumowanie-tygodnia/podsumowanie-tygodnia-30-listopada-5-grudnia"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kierowcy poruszający się po Gliwicach muszą przygotować się na zmiany w organizacji ruchu. Od poniedziałku, 7 grudnia 2026 roku, planowane jest wznowienie prac drogowych w dzielnicy Obrońców Pokoju. Roboty obejmą wymianę nawierzchni na końcowym fragmencie jezdni ulicy Paderewskiego.

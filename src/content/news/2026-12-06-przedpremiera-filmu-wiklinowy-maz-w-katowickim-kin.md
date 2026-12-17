@@ -10,7 +10,7 @@ location: "Kino Kosmos, Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/przedpremiera-wiklinowy-maz/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Fani kinowych unikalności znajdą coś dla siebie w katowickim Kinie Kosmos przy ul. Sokolskiej 66. W poniedziałek, 7 grudnia o godzinie 18:30 w sali Nostromo odbędzie się specjalna przedpremiera filmu „Wiklinowy mąż”.

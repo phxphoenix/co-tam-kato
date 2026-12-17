@@ -10,7 +10,7 @@ location: "Kino Kosmos, Sala Nostromo"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/andre-rieu-pada-snieg-nowy-koncert-bozonarodzeniowo-noworoczny/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kino Kosmos w Katowicach zaprasza na nowy widowiskowy koncert bożonarodzeniowo-noworoczny André Rieu zatytułowany „Pada śnieg!”. Pokaz odbędzie się w niedzielę, 6 grudnia 2026 roku, o godzinie 15:15 w sali Nostromo.

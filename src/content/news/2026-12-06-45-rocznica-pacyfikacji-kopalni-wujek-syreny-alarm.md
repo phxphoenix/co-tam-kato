@@ -10,7 +10,7 @@ location: "Katowice (Kopalnia Wujek oraz całe miasto)"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/45-rocznica-pacyfikacji-kopalni-Wujek-W-Katowicach-zabrzmia-syreny-Program/idn:13841"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowice przygotowują się do upamiętnienia jednego z najtragiczniejszych dni w najnowszej historii miasta. 16 grudnia przypada 45. rocznica pacyfikacji kopalni „Wujek”, w której od kul ZOMO zginęło dziewięciu górników.
