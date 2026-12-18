@@ -10,7 +10,7 @@ location: "Kino Kosmos (Sala Solaris), Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/euroshorts-najlepsze-krotkie-metraze/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miłośnicy kina krótkometrażowego będą mieli okazję zobaczyć selekcję najciekawszych etiud filmowych z Europy. W poniedziałek, 7 grudnia 2026 roku o godzinie 18:00 w katowickim Kinie Kosmos przy ul. Sokolskiej 66 odbędzie się pokaz specjalny Euroshorts.

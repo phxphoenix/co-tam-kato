@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/mikolaj-przejechal-przez-bytom-za-tydzien-na-rynku-pojawia-sie-renifery"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Po uroczystym mikołajkowym korowodzie Bytomski Jarmark Świąteczny zapowiada kolejne atrakcje dla mieszkańców. W najbliższy weekend na bytomskim Rynku stanie mobilna zagroda z żywymi reniferami.

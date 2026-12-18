@@ -10,7 +10,7 @@ location: "Katowice (różne dzielnice)"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Bozodrzewy-znikna-z-Katowic-Drzewa-zagrazaja-rodzimej-przyrodzie/idn:13845"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Katowicach rozpoczęły się wycinki bożodrzewu gruczołowatego. Gatunek ten został uznany za inwazyjny roślinny okaz obcego pochodzenia, który bardzo szybko się rozprzestrzenia i stwarza zagrożenie dla rodzimych gatunków drzew i krzewów.

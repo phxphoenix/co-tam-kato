@@ -10,7 +10,7 @@ location: "Przystanek kolejowy Katowice Szopienice Południowe"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/miasto/szopienice-burowiec-/Nowy-peron-w-Katowicach-Szopienicach-od-13-grudnia-Na-stacji-zmiany-dla-pasazerow/idn:13863"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od 13 grudnia podróżni na przystanku Katowice Szopienice Południowe będą korzystać z nowo wybudowanego peronu. Dostęp do niego zapewniono od strony ulicy 11 Listopada za pomocą schodów oraz windy dostosowanej do potrzeb osób o ograniczonej mobilności.

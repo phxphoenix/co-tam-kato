@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "od 6 lat"
 sourceUrl: "https://pik.katowice.pl/beboki-spektakl-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie stwory z miejskich podań i figurek rozstawionych w przestrzeni miasta trafiają na scenę teatru. Zapowiedziano premierę pierwszego spektaklu familijnego w całości poświęconego Bebokom z Katowic.

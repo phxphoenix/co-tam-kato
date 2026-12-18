@@ -10,7 +10,7 @@ location: "Kino Kosmos (Sala Nostromo), Katowice"
 isAlert: false
 sourceUrl: "https://kosmos.katowice.pl/repertuar/modowy-klub-filmowy-to-wspaniale-zycie/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowickie Kino Kosmos kontynuuje swoje flagowe cykle kinowe. W wtorek, 8 grudnia 2026 roku o godzinie 18:00 w sali Nostromo wyświetlony zostanie arcydzieło światowej kinematografii – film „To wspaniałe życie” (It's a Wonderful Life) w reżyserii Franka Capry.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i młodzieży"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/kalejdoskop-49"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Narodowej Orkiestrze Symfonicznej Polskiego Radia w Katowicach odbędzie się kolejne wydarzenie edukacyjne z cenionego cyklu Kalejdoskop. We środę, 9 grudnia 2026 roku o godzinie 09:30 w Sali Kameralnej zaprezentowany zostanie program „Projekt Ocean – wielorybi rave i inne historie”.

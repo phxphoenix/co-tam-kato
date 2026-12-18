@@ -10,7 +10,7 @@ location: "Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/nowe-osiedla-lepsze-warunki-mieszkaniowy-plan-gliwic-na-2027-rok"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W projekcie budżetu Gliwic na 2027 rok zarezerwowano 282,7 mln zł na gospodarkę mieszkaniową. Największym przedsięwzięciem będzie budowa osiedla przy ul. św. Wojciecha z 307 mieszkaniami, na co przeznaczono 72 mln zł.
