@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/sylwester-pod-palmami-od-czwartku-sprzedaz-kolejnej-puli-biletow"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 PreZero Arena Gliwice przygotowuje wyjątkowe powitanie 2027 roku w plażowym klimacie. W czwartek 10 grudnia o godzinie 12:00 w serwisie Eventim rusza sprzedaż drugiej puli biletów na imprezę „Noc gorącego lata”.

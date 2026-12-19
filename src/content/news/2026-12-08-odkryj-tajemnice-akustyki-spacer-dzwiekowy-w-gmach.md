@@ -10,7 +10,7 @@ location: "NOSPR Katowice"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/spacer-dzwiekowy-26"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Narodowa Orkiestra Symfoniczna Polskiego Radia zaprasza na kolejną odsłonę cyklu „Spacer dźwiękowy”. Wydarzenie odbędzie się w piątek, 11 grudnia 2026 roku o godzinie 10:30 w siedzibie NOSPR w Katowicach.

@@ -10,7 +10,7 @@ location: "Biurowiec ING, ul. Sokolska 34, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Nowy-Starbucks-w-Katowicach-Kawiarnia-otwiera-sie-w-biurowcu-ING-przy-ul-Sokolskiej/idn:13866"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Sieć Starbucks zdecydowała się na otwarcie kolejnej kawiarni na mapie Katowic. Nowy punkt powstał w biurowcu ING przy ul. Sokolskiej 34.

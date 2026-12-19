@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i młodzieży"
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/ekstra-klasa-26"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W piątek 11 grudnia o godz. 10:30 w gmachu Narodowej Orkiestry Symfonicznej Polskiego Radia w Katowicach odbędzie się wydarzenie z cyklu „Ekstra klasa”.

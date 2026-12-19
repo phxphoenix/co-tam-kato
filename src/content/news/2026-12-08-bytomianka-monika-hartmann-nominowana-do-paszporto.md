@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/zespol-bytomianki-moniki-hartmann-nominowany-do-paszportow-polityki"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Wspaniałe wyróżnienie dla artystki z Górnego Śląska. Zespół Cohaere Ensemble, w którym gra bytomianka Monika Hartmann, został nominowany do tegorocznych Paszportów „Polityki” w kategorii muzyka poważna.

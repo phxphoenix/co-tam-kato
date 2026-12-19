@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://www.wkatowicach.eu/informacje/poza-katowicami/Kolejka-Elka-w-Parku-Slaskim-znow-jezdzi-w-trojkacie-Otwarto-trzeci-odcinek-Zdjecia-cennik/idn:13872"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Historyczny moment w Parku Śląskim. Po niemal dwóch dekadach uroczyście oddano do użytku trzeci odcinek legendarnej Kolei Linowej ELKA, łączący Stadion Śląski z Planetarium Śląskim.

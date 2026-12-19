@@ -10,7 +10,7 @@ location: "Nikiszowiec, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Jarmark-na-Nikiszu-2026-w-Katowicach-Program-godziny-otwarcia-i-bezplatne-autobusy/idn:13865"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Już w najbliższy czwartek, 11 grudnia 2026 roku, rozpoczną się tradycyjne, długo wyczekiwane wydarzenia w jednym z najpiękniejszych miejsc aglomeracji. Jarmark na Nikiszu potrwa do 13 grudnia, oferując odwiedzającym niepowtarzalny klimat zabytkowej architektury połączony ze świąteczną oprawą.
