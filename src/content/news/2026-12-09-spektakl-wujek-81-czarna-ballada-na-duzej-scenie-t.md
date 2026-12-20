@@ -10,7 +10,7 @@ location: "Teatr Śląski, Duża Scena"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/wujek-81-czarna-ballada/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 12 grudnia 2026 roku o godz. 18:00 na Dużej Scenie Teatru Śląskiego im. Stanisława Wyspiańskiego w Katowicach odbędzie się pokaz spektaklu „Wujek.81. Czarna ballada” w reżyserii Roberta Talarczyka.

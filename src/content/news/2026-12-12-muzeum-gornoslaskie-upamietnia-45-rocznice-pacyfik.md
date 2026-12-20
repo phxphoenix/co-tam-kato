@@ -10,7 +10,7 @@ location: "Muzeum Górnośląskie w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/45-lat-po-pacyfikacji-kopalni-wujek-bytom-upamietni-rocznice-wystawa"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Muzeum Górnośląskim w Bytomiu można oglądać nową wystawę przygotowaną z okazji zbliżającej się 45. rocznicy pacyfikacji kopalni „Wujek”. Ekspozycja zestawiamy twórczość z lat 80. z pracami artystów z późniejszych okresów.

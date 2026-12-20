@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://silesion.pl/meta-muse-w-polsce-jak-zaczac-ustawienia-ceny-kod/?utm_source=rss&utm_medium=rss&utm_campaign=meta-muse-w-polsce-jak-zaczac-ustawienia-ceny-kod"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Użytkownicy w Polsce zyskali dostęp do nowej technologii od koncernu Meta. Osobisty agent sztucznej inteligencji o nazwie Muse oficjalnie wszedł na polski rynek, oferując zaawansowane możliwości wsparcia codziennych obowiązków cyfrowych.

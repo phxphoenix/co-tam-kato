@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "http://gliwice.eu/node/63895"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W poniedziałek, 14 grudnia 2026 roku na Stadionie Miejskim w Gliwicach odbędzie się mecz Ekstraklasy pomiędzy Piastem Gliwice a Zagłębiem Lubin. Spotkanie sportowe zyska wyjątkowy charakter dzięki obchodom 80-lecia funduszu UNICEF.

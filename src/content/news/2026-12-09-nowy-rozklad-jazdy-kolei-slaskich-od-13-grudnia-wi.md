@@ -10,7 +10,7 @@ location: "Dworzec PKP w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Nowy-rozklad-jazdy-Kolei-Slaskich-20262027-Wiecej-pociagow-i-zmiany-w-polaczeniach-z-Katowic/idn:13864"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od niedzieli, 13 grudnia 2026 roku wchodzi w życie nowy roczny rozkład jazdy Kolei Śląskich na sezon 2026/2027. Regionalny przewoźnik zwiększy liczbę codziennie uruchamianych pociągów z 570 do 620 połączeń w całej metropolii i województwie.
