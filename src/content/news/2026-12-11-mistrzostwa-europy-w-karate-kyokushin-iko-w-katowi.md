@@ -10,7 +10,7 @@ location: "Arena Katowice"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/okolo-950-karatekow-na-tatami-katowice-goszcza-mistrzostwa-europy-w-karate"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowice staną się stolicą europejskiego karate. W dniach 12–13 grudnia 2026 roku w Arenie Katowice zaplanowano rywalizację blisko 950 zawodniczek i zawodników z 24 państw.

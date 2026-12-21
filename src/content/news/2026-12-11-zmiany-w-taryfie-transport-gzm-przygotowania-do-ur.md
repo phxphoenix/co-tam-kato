@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/10/przygotowania-do-uruchomienia-metrokolei-zmiany-w-taryfie-transport-gzm/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zarząd Górnośląsko-Zagłębiowskiej Metropolii przyjął uchwałę wprowadzającą zmiany w taryfie Transport GZM, przygotowujące system do uruchomienia przewozów w ramach Metrokolei.
