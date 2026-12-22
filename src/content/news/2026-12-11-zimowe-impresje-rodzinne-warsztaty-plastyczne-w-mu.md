@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "6-9 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8823"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 12 grudnia 2026 roku o godzinie 11:00 w Muzeum Śląskim odbędzie się kolejne spotkanie z rodzinnego cyklu „Sztuka na start”. Zajęcia skierowane są do dzieci w wieku 6–9 lat oraz ich rodziców.

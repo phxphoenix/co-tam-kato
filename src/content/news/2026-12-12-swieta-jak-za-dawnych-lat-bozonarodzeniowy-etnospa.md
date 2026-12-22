@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "Dla dzieci i rodziców"
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/swieta-jak-za-dawnych-lat-chorzowski-skansen-zaprasza-na-wyjatkowy-etnospacer"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 20 grudnia, w Muzeum „Górnośląski Park Etnograficzny w Chorzowie” odbędzie się rodzinny etnospacer poświęcony dawanym zwyczajom bożonarodzeniowym.

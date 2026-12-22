@@ -10,7 +10,7 @@ location: "Teatr im. Tadeusza Różewicza w Gliwicach"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/wszystko-jest-w-porzadku-dopoki-umieramy-we-wlasciwej-kolejnosci-polska"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na Dużej Scenie Teatru im. Tadeusza Różewicza odbędzie się polska prapremiera spektaklu „Wszystko jest w porządku, dopóki umieramy we właściwej kolejności” w reżyserii Iwony Kempy. Premiera zaplanowana jest na sobotę, 12 grudnia 2026 roku.

@@ -10,7 +10,7 @@ location: "Dolina Trzech Stawów, Katowice"
 isAlert: false
 sourceUrl: "https://silesion.pl/rolkostrada-dolina-trzech-stawow-katowice-podniesiona/?utm_source=rss&utm_medium=rss&utm_campaign=rolkostrada-dolina-trzech-stawow-katowice-podniesiona"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zakończyły się prace modernizacyjne na popularnej rolkostradzie w katowickiej Dolinie Trzech Stawów. Zalewany regularnie po ulewach odcinek trasy został podniesiony i uporządkowany.

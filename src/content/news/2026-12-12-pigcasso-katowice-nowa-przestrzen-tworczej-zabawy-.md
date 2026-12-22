@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i dorosłych"
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Pigcasso-Katowice-kolorowa-atrakcja-dla-dzieci-i-doroslych-Odkryj-wyjatkowe-miejsce-na-mapie-Katowic/idn:13880"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na mapie Katowic pojawiła się nowa nietypowa atrakcja – Pigcasso Katowice. To przestrzeń stworzona z myślą o swobodnej twórczości plastycznej, gdzie uczestnicy mogą chlapać farbami i tworzyć własne obrazy bez obawy o zabrudzenia.

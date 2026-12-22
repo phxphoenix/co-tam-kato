@@ -10,7 +10,7 @@ location: "Willa Caro w Gliwicach"
 isAlert: false
 sourceUrl: "http://gliwice.eu/node/63924"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum w Gliwicach zaprasza do Willi Caro na nową wystawę czasową „Muzyczna rewolucja. Historia Gliwickiej Alternatywnej Sceny”. Ekspozycja przybliża bogatą historię niezależnych zespołów i twórców działających w Gliwicach w latach 80. XX wieku.

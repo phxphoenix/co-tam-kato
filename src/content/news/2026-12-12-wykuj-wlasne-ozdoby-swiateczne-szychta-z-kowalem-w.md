@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "Dla całych rodzin"
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/wykuj-wlasne-ozdoby-swiateczne-muzeum-hutnictwa-zaprasza-na-wyjatkowe-warsztaty"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 12 grudnia 2026 roku, Muzeum Hutnictwa w Chorzowie organizuje świąteczną odsłonę tradycyjnej „Szychty z Kowalem”. W godzinach od 11:00 do 17:00 odwiedzający będą mogli poznać arkana dawnego rzemiosła.

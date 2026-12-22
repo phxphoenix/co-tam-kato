@@ -10,7 +10,7 @@ location: "Cały region / Tychy"
 isAlert: true
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/bezplatna-pomoc-dla-mieszkancow-slaska-pokrzywdzonych-przestepstwem-numer-116-006"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Pod bezpłatnym i anonimowym numerem telefonu 116 006 działa ogólnopolska Linia Pomocy Pokrzywdzonym. Z pomocy mogą korzystać osoby dotknięte przestępstwem, świadkowie oraz ich bliscy z terenu całego województwa śląskiego.

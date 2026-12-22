@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Gotuj-z-Korfantym-Przedwojenne-przepisy-z-katowickiej-Polonii-trafily-do-ksiazki-Zdjecia/idn:13889"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Risotto mediolańskie, kanapki z krewetkami czy kawa ze śmietanką na lodzie – to tylko niektóre z przedwojennych przysmaków publikowanych w latach 30. XX wieku na łamach katowickiego dziennika „Polonia”, wydawanego przez Wojciecha Korfantego.

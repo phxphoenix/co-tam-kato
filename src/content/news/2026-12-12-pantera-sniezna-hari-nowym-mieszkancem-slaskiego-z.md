@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/nowy-mieszkaniec-slaskiego-zoo-hari-przyjechal-prosto-z-francji"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Ogród Zoologiczny w Chorzowie ma nowego lokatora. Z francuskiego parku WOW Safari Thoiry przyjechał 13-letni samiec pantery śnieżnej o imieniu Hari.

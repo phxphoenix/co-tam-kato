@@ -10,7 +10,7 @@ location: "Teatr Śląski – Duża Scena"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/teatr-domowy-stanu-wojennego-3/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Teatr Śląski im. Stanisława Wyspiańskiego w Katowicach wystawi na Dużej Scenie spektakl przypominający podziemne inicjatywy artystyczne z okresu stanu wojennego.

@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/11/katowice-i-gzm-polska-stolica-kultury-2027/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowice wspólnie z Górnośląsko-Zagłębiowską Metropolią uzyskały tytuł Polskiej Stolicy Kultury 2027. Wyróżnienie po raz pierwszy doceniło nie pojedyncze miasto, lecz cały obszar metropolitalny skupiający 41 gmin – od Pyskowic po Sławków.
