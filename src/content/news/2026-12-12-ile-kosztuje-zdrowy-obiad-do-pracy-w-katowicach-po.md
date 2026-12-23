@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://silesion.pl/zdrowy-obiad-do-pracy-katowice-koszt/?utm_source=rss&utm_medium=rss&utm_campaign=zdrowy-obiad-do-pracy-katowice-koszt"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Według najnowszych wyliczeń, zdrowy obiad jedzony w katowickich lokalach przez 20 dni roboczych to wydatek rzędu 500–780 zł miesięcznie przy cenie zestawu od 25 do 39 zł.

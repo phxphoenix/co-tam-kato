@@ -10,7 +10,7 @@ location: "Katowice, ul. Wincentego Pola"
 isAlert: true
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Zatrucie-czadem-w-Katowicach-Dwoje-dzieci-trafilo-do-szpitala/idn:13904"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W piątek, 11 grudnia, w budynku przy ulicy Wincentego Pola w Katowicach doszło do niebezpiecznego zdarzenia. Dwoje dzieci z objawami zatrucia tlenkiem węgla zostało przewiezionych do szpitala. Prawdopodobną przyczyną była usterka kotła gazowego.
