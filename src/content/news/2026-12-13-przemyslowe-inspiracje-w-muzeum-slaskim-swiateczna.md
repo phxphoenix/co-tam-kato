@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "10-15 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8824"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę, 19 grudnia 2026 roku, o godzinie 11:00 Muzeum Śląskie w Katowicach zorganizuje kolejne zajęcia w ramach cyklu „Przemysłowe inspiracje”. Nowa odsłona, zatytułowana „Świąteczna przekładnia”, skierowana jest do dzieci i młodzieży w wieku od 10 do 15 lat.

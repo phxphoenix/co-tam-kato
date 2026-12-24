@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/MESST-Festival-w-Katowicach-Do-line-upu-dolaczaja-Labrinth-Lykke-Li-i-WILLOW/idn:13899"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Organizatorzy nowej imprezy muzycznej w Katowicach ujawnili kolejne gwiazdy MESST Festival. Do ogłoszonych wcześniej zespołów Massive Attack, The Kooks oraz Caroline Polachek dołączają wybitni artyści światowej sceny: Labrinth, Lykke Li, Montell Fish, Shygirl oraz WILLOW.

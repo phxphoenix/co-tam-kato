@@ -10,7 +10,7 @@ location: "NOSPR Katowice, plac Wojciecha Korfantego 1"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/spacer-dzwiekowy-27"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 We wtorek, 15 grudnia 2026 roku, o godzinie 10:30 w katowickiej siedzibie NOSPR odbędzie się kolejny odsłona popularnego spaceru dźwiękowego. Uczestnicy będą mieli okazję poznać tajniki wyjątkowej akustyki gmachu oraz zajrzeć w zakamarki sali koncertowej.

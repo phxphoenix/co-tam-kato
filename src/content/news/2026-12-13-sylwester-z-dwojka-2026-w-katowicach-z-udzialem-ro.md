@@ -10,7 +10,7 @@ location: "Spodek i Międzynarodowe Centrum Kongresowe w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/kultura-i-rozrywka/Robbie-Williams-wystapi-w-Katowicach-Swiatowa-gwiazda-na-Sylwestra-z-Dwojka-2026/idn:13797"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowice ponownie staną się sylwestrową stolicą Polski. Podczas tegorocznego Sylwestra z Dwójką, organizowanego w Strefie Kultury wokół Spodka i MCK, na scenie pojawi się światowej sławy wokalista Robbie Williams.
