@@ -10,7 +10,7 @@ location: "ul. Chorzowska, Gliwice"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/ulica-chorzowska-inwestycja-krok-po-kroku-co-dzieje-sie-na-budowie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na blisko 3-kilometrowym odcinku ulicy Chorzowskiej w Gliwicach trwają zaawansowane roboty związane z budową nowej kanalizacji deszczowej oraz infrastruktury podziemnej. W rejonie wiaduktu autostrady i zajezdni PKM wprowadzono tymczasową organizację ruchu, która potrwa do kwietnia 2027 roku.

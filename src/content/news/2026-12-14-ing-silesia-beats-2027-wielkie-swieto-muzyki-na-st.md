@@ -10,7 +10,7 @@ location: "Stadion Śląski, Chorzów"
 isAlert: false
 sourceUrl: "https://superautostadionslaski.pl/wydarzenie/ing-silesia-beats-2027"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kocioł Czarownic po raz kolejny zamieni się w ogromną scenę muzyki klubowej i elektronicznej. Stadion Śląski w Chorzowie zapowiedział wydarzenie ING Silesia Beats 2027, które zgromadzi miłośników nowocześnie brzmiącej muzyki z całej Polski.

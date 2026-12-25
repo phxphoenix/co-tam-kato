@@ -10,7 +10,7 @@ location: "Spodek Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Startuja-Klubowe-Mistrzostwa-Swiata-w-Pilce-Siatkowej-Mezczyzn-2026-w-Katowicach/idn:13915"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 15 grudnia 2026 roku w Katowicach startują Klubowe Mistrzostwa Świata w Piłce Siatkowej Mężczyzn 2026. Do rywalizacji w stolicy Górnego Śląska przystępuje osiem najlepszych drużyn klubowych z Europy, Ameryki Południowej, Azji oraz Afryki.

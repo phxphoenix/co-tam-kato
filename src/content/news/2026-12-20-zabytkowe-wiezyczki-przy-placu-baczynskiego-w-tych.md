@@ -10,7 +10,7 @@ location: "Plac Baczyńskiego, Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/zabytkowe-wiezyczki-w-tychach-odzyskuja-dawny-wyglad-pierwszy-etap-remontu-zakonczony"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Dobiegł końca pierwszy etap prac konserwatorskich przy zabytkowych wieżyczkach architektonicznych w rejonie placu Baczyńskiego w Tychach. Kompleksowy remont przeszły dwie zewnętrzne konstrukcje usytuowane przy ulicy Bocheńskiego 8 oraz ulicy Bibliotecznej 23.

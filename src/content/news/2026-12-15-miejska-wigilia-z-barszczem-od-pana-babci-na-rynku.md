@@ -10,7 +10,7 @@ location: "Rynek w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/zywe-renifery-na-rynku-w-bytomiu-przed-nami-miejskie-koledowanie-z-panem-babcia"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W piątek 18 grudnia 2026 roku w godzinach od 14:00 do 19:00 na bytomskim Rynku odbędzie się miejskie spotkanie wigilijne. To kolejna odsłona trwającego jarmarku świątecznego, który gromadzi mieszkańców w centrum miasta.

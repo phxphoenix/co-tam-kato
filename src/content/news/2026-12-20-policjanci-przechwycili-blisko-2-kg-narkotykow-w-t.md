@@ -10,7 +10,7 @@ location: "Tychy (Stare Tychy)"
 isAlert: true
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/zatrzymanie-w-starych-tychach-blisko-2-kg-narkotykow-w-mieszkaniu-34-latka"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Policjanci wydziału kryminalnego z Tychów zatrzymali 34-letniego mieszkańca powiatu pszczyńskiego podejrzanego o posiadanie znacznych ilości środków odurzających.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "7-15 lat"
 sourceUrl: "https://www.planetarium.edu.pl/aktualnosci.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Planetarium – Śląski Park Nauki w Chorzowie przygotowało specjalny program zajęć na nadchodzące ferie zimowe. Od 18 do 31 stycznia 2027 roku dzieci i młodzież szkolna będą mogły wziąć udział w cyklu interaktywnych seansów i warsztatów popularnonaukowych.

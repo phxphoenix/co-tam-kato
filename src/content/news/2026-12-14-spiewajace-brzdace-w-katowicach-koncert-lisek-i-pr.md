@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-8 lat"
 sourceUrl: "https://pik.katowice.pl/spiewajace-brzdace-lisek-i-przyjaciele-koncert-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Jeden z najpopularniejszych polskich projektów muzyczno-edukacyjnych dla dzieci – Śpiewające Brzdące – wystąpi w Katowicach z koncertem „Lisek i Przyjaciele”. Znane z portalu YouTube piosenki wybrzmią na żywo w pełnej oprawie scenicznej.

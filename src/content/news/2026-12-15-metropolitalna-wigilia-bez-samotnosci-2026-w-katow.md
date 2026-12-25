@@ -10,7 +10,7 @@ location: "Międzynarodowe Centrum Kongresowe w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Metropolitalna-Wigilia-bez-Samotnosci-2026-w-Katowicach-Przy-wspolnym-stole-zasiada-tysiace-osob-Zdjecia/idn:13913"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 24 grudnia 2026 roku w Międzynarodowym Centrum Kongresowym w Katowicach odbędzie się tradycyjna Metropolitalna Wigilia bez Samotności. Wydarzenie skierowane jest do wszystkich, którzy tego dnia potrzebują bliskości, ciepła i obecności drugiego człowieka.
