@@ -10,7 +10,7 @@ location: "Plac Wolności, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Tramwaje-wroca-na-Plac-Wolnosci-w-Katowicach-tuz-przed-swietami-Koniec-waznego-etapu-prac-modernizacyjnych-torowiska-/idn:13920"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Świetna wiadomość dla pasażerów katowickiej komunikacji miejskiej. Spółka Tramwaje Śląskie poinformowała o domykaniu prac modernizacyjnych na torowisku wokół Placu Wolności w centrum Katowic.

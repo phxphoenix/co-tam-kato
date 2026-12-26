@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-10 lat"
 sourceUrl: "https://pik.katowice.pl/smok-w-straszkach-wielkich-spektakl-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę 17 stycznia 2027 roku o godzinie 12:00 odbędzie się pokaz spektaklu familijnego „Smok w Straszkach Wielkich”. To pełna ciepła i humoru opowieść o miasteczku stojącym przed dylematem: zaufać nietypowej smoczej rodzinie czy zamknąć się za murami obronnymi.

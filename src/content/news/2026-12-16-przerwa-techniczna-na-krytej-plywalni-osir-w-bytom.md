@@ -10,7 +10,7 @@ location: "Pływalnia Kryta OSiR w Bytomiu"
 isAlert: true
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/plywalnia-kryta-w-bytomiu-zostanie-zamknieta-osir-zaplanowal-przerwe-techniczna"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Ośrodek Sportu i Rekreacji w Bytomiu poinformował o planowanej przerwie technicznej na Pływalni Krytej przy ul. Parkowej. Obiekt będzie niedostępny dla mieszkańców od 21 grudnia 2026 roku do 1 stycznia 2027 roku włącznie.

@@ -10,7 +10,7 @@ location: "Muzeum Śląskie w Katowicach"
 isAlert: false
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8821"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W piątek 18 grudnia 2026 roku o godzinie 17:30 w Muzeum Śląskim przy ul. T. Dobrowolskiego 1 odbędzie się spotkanie z cyklu oprowadzań kuratorskich. Tematem przewodnim będzie wystawa „Wielkie sezony. Teatr Andrzeja Kreutza Majewskiego”.

@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/15/nowe-ceny-biletow-transport-gzm-od-11-stycznia-zmiany-w-taryfie-i-nowe-zasady-korzystania-z-biletow-pakietowych/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od 11 stycznia 2027 roku wchodzi w życie zaktualizowana taryfa opłat w komunikacji miejskiej Transport GZM. Zmiany obejmują zarówno ceny wybranych biletów jednorazowych i krótkookresowych, jak i zasady korzystania z biletów pakietowych.

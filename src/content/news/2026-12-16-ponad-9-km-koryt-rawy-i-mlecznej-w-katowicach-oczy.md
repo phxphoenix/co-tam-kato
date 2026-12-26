@@ -10,7 +10,7 @@ location: "Rawa i Mleczna, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Rawa-i-Mleczna-w-Katowicach-oczyszczone-Ponad-9-kilometrow-rzek-przeszlo-konserwacje-Zdjecia/idn:13923"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Spółka Katowicach Inwestycje sfinalizowała tegoroczne prace utrzymaniowe na dwóch głównych rzekach przepływających przez miasto – Rawie oraz Mlecznej. Łącznie udrożniono ponad 9 kilometrów koryt rzecznych.

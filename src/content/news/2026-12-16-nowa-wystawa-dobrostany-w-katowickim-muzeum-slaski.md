@@ -10,7 +10,7 @@ location: "Muzeum Śląskie w Katowicach"
 isAlert: false
 sourceUrl: "https://slaskaopinia.pl/2026/12/15/czym-sa-dobrostany-i-czy-odpowiedz-znajdziemy-na-nowej-wystawie-muzeum-slaskiego-w-katowicach"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Muzeum Śląskim w Katowicach można oglądać nową wystawę czasową zatytułowaną „Dobrostany”. Ekspozycja podejmuje refleksję nad stanem emocjonalnym i psychicznym współczesnego człowieka oraz rolą sztuki w budowaniu poczucia bezpieczeństwa.
