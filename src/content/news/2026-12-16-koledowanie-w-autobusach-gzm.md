@@ -10,7 +10,7 @@ location: "Autobusy Transportu GZM"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/koledy-w-autobusach-transport-gzm-sprawdz-linie-i-godziny-swiatecznych-przejazdow"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę 19 grudnia pasażerowie transportu publicznego w metropolii mogą spodziewać się wyjątkowych muzycznych gości. Chór gospel „Z Miłości” wykona kolędy podczas przejazdów autobusowych.

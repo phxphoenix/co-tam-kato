@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/16/budzet-metropolii-na-2027-rok-jednoglosnie-przyjety/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Podczas sesji Zgromadzenia Górnośląsko-Zagłębiowskiej Metropolii radni jednogłośnie przyjęli projekt budżetu na 2027 rok. Łączne wydatki związku metropolitalnego zaplanowano na kwotę około 2,7 mld zł przy zbliżonym poziomie dochodów.

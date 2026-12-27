@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-10 lat"
 sourceUrl: "https://pik.katowice.pl/dobry-las-spektakl-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 7 lutego 2027 roku o godzinie 12:00, w Katowicach odbędzie się spektakl dla dzieci „Dobry Las”. To pouczająca opowieść o magicznym lesie, w którym zwierzęta żyją w harmonii do momentu, gdy pojawia się groźba wycinki pod budowę wielkiego sklepu.

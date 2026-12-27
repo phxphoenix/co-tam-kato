@@ -10,7 +10,7 @@ location: "Stacja kolejowa Katowice-Podlesie"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/kolejny-krok-w-kierunku-budowy-wezla-przesiadkowego-w-podlesiu"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miasto Katowice rozpoczęło poszukiwania projektanta dla nowego zintegrowanego węzła przesiadkowego w Podlesiu. Obecny parking przy przystanku kolejowym liczy zaledwie 49 miejsc postojowych i w porannym szczycie zapełnia się błyskawicznie, uniemożliwiając wygodne przesiadki na pociąg.

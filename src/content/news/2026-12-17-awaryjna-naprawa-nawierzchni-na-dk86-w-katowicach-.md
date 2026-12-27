@@ -10,7 +10,7 @@ location: "DK86, Katowice Murcki"
 isAlert: true
 sourceUrl: "https://silesion.pl/katowice-awaryjna-naprawa-dk86-murcki-17-grudnia/?utm_source=rss&utm_medium=rss&utm_campaign=katowice-awaryjna-naprawa-dk86-murcki-17-grudnia"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miejski Zarząd Ulic i Mostów w Katowicach informuje o rozpoczęciu pilnych prac remontowych na trasie DK86. Od czwartku, 17 grudnia 2026 roku, w rejonie dzielnicy Murcki prowadzone będą punktowe naprawy nawierzchni w kierunku Tychów.

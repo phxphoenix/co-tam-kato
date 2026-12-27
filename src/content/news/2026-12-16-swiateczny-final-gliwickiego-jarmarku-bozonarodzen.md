@@ -10,7 +10,7 @@ location: "Rynek w Gliwicach"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/swiateczny-final-na-gliwickim-rynku-przed-nami-weekend-pelen-atrakcji"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Gliwicki Rynek zaprasza na finał Jarmarku Bożonarodzeniowego. W piątek 18 grudnia o godz. 18:00 w Kinie Amok odbędzie się pokaz filmu „Kevin sam w domu”. 

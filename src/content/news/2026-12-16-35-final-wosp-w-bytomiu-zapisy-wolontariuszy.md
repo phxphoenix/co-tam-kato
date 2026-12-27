@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/bytom-szykuje-sie-do-35-finalu-wosp-ruszyly-zapisy-wolontariuszy"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Bytomski sztab Wielkiej Orkiestry Świątecznej Pomocy rozpoczął rekrutację wolontariuszy na 35. Finał, który odbędzie się 31 stycznia 2027 roku.

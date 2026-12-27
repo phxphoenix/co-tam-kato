@@ -10,7 +10,7 @@ location: "Szpital Specjalistyczny nr 1 w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/ponad-17-mln-zl-na-modernizacje-zol-u-w-bytomiu-pacjenci-juz-korzystaja-z-nowych-sal"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Pacjenci Szpitala Specjalistycznego nr 1 w Bytomiu mogą już korzystać ze zmodernizowanego oddziału Zakładu Opiekuńczo-Leczniczego przy Al. Legionów 49. W ramach wartej ponad 17 mln zł inwestycji, sfinansowanej ze środków Krajowego Planu Odbudowy, gruntownie przebudowano sale na pierwszym piętrze.

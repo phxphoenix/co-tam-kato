@@ -10,7 +10,7 @@ location: "Plac Miarki, Katowice"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/targ-po-zmroku-wraca-do-katowic-swiateczne-zakupy-warsztaty-i-nagrody"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę 19 grudnia Plac Miarki w Katowicach zmieni się w klimatyczne miejsce świątecznych inspiracji. W godzinach 14:00–17:00 odbędzie się druga edycja „Targu po zmroku”.

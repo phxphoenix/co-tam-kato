@@ -10,7 +10,7 @@ location: "Uniwersytet Śląski w Katowicach"
 isAlert: true
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Strazacy-i-pirotechnicy-na-Uniwersytecie-Slaskim-Chodzi-o-substancje-przechowywana-od-kilkudziesieciu-lat/idn:13938"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Strażacy oraz policyjni pirotechnicy prowadzili w środę, 16 grudnia, działania na terenie Wydziału Nauk Przyrodniczych Uniwersytetu Śląskiego. Służby zostały wezwane w związku ze znalezieniem niebezpiecznej substancji chemicznej, która znajdowała się w magazynie uczelni od kilkudziesięciu lat.

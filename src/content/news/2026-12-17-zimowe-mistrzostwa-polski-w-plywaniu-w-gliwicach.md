@@ -10,7 +10,7 @@ location: "Kryta Pływalnia Olimpijczyk w Gliwicach"
 isAlert: false
 sourceUrl: "http://gliwice.eu/node/63985"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na krytej pływalni Olimpijczyk na osiedlu Kopernika w Gliwicach rozpoczęły się Zimowe Mistrzostwa Polski w Pływaniu na krótkim basenie (25 m). Przez cztery dni, aż do soboty, o medale i minima na międzynarodowe zawody rywalizować będą najlepsi polscy pływacy i pływaczki.
