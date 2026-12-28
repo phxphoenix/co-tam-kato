@@ -10,7 +10,7 @@ location: "Spodek Katowice"
 isAlert: false
 sourceUrl: "https://www.spodekkatowice.pl/pl/wydarzenia/sylwester-z-dwojka,4191.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miłośnicy imprez pod gołym niebem mogą przygotować się na niezapomnianą noc sylwestrową. Wraz z TVP Katowice po raz kolejny zapraszają na „Sylwestra z Dwójką”, który odbędzie się 31 grudnia 2026 roku na placu przed katowickim Spodkiem.

@@ -10,7 +10,7 @@ location: "Pływalnia „Olimpijczyk”, Gliwice"
 isAlert: false
 sourceUrl: "https://silesion.pl/mistrzostwa-polski-plywanie-gliwice-rekord-sztafety-katowice/?utm_source=rss&utm_medium=rss&utm_campaign=mistrzostwa-polski-plywanie-gliwice-rekord-sztafety-katowice"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Znakomite wieści z krytej pływalni „Olimpijczyk” w Gliwicach, gdzie trwają Zimowe Mistrzostwa Polski w Pływaniu. Męska sztafeta reprezentująca AZS AWF Katowice pobiła rekord Polski.

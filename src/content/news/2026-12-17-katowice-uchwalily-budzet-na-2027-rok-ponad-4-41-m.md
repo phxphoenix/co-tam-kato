@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Katowice-maja-budzet-na-2027-rok-Ponad-441-mld-zl-wydatkow-najwiecej-na-oswiate/idn:13945"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Rada Miasta Katowice przyjęła budżet na 2027 rok. Dochody miasta zaplanowano na poziomie 4,02 mld zł, natomiast wydatki przekroczą 4,41 mld zł. Tradadycyjnie największa część budżetu zostanie przeznaczona na zadania związane z oświatą i wychowaniem.

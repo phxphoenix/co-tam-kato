@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i rodzin"
 sourceUrl: "https://ateneumteatr.pl/event/prawie-ostatnie-swieta-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-3/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Teatr Lalki i Aktora Ateneum przygotował dla młodych widzów i ich opiekunów adaptację opowiadania Jo Nesbø „(Prawie) ostatnie święta”. Najbliższy poranny pokaz zaplanowano na 8 stycznia 2027 roku o godz. 9:30 na Scenie Ateneum przy ul. św. Jana 10.

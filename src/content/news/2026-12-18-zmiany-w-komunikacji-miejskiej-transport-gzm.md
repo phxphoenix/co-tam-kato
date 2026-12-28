@@ -10,7 +10,7 @@ location: "Katowice, Plac Wolności"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/tramwaje-wracaja-na-plac-wolnosci-w-katowicach-od-21-grudnia-duze-zmiany-w-komunikacji"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od 21 grudnia pasażerowie Transportu GZM muszą przygotować się na zmiany w kursowaniu tramwajów. Przywrócony zostanie ruch przez Plac Wolności w Katowicach, co wiąże się z powrotem wielu linii na ich dotychczasowe trasy. 

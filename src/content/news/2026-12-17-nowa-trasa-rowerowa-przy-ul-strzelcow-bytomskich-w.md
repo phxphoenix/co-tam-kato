@@ -10,7 +10,7 @@ location: "Gliwice, ul. Strzelców Bytomskich"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/nowa-trasa-rowerowa-i-pieszo-rowerowa-przy-ul-strzelcow-bytomskich"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Gliwicach odebrano dwukilometrowy trakt dla rowerzystów i pieszych biegnący wzdłuż ul. Strzelców Bytomskich od ul. Narutowicza do ul. Jachtowej. Nowa trasa w przyszłości połączy się z traktem rowerowym rejonie stacji Gliwice-Łabędy.

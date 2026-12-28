@@ -10,7 +10,7 @@ location: "Gliwice, ul. Kujawska 80"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/300-mln-zl-w-obligacjach-skarbu-panstwa-na-budowe-pierwszego-etapu-szpitala"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Uniwersytet Medyczny w Katowicach pozyskał obligacje skarbowe o wartości 300 mln zł z przeznaczeniem na rozpoczęcie budowy Szpitala Uniwersyteckiego – Centrum Chorób Cywilizacyjnych przy ul. Kujawskiej w Gliwicach. Koszt całego kompleksu szacowany jest na 2,34 mld zł brutto.

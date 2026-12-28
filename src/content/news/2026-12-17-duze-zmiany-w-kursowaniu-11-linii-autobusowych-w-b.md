@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/od-soboty-zmiany-w-autobusach-w-bytomiu-sprawdz-liste-11-linii"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Od soboty 19 grudnia 2026 roku wejdą w życie korekty rozkładów jazdy dla 11 linii autobusowych kursujących przez Bytom. Zmiany zostały przygotowane we współpracy z Zarządem Transportu GZM z uwzględnieniem wniosków mieszkańców dotyczących godzin dojazdów oraz przesiadek.

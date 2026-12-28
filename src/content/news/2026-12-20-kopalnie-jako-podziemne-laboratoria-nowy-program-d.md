@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: false
 sourceUrl: "https://metropoliagzm.pl/2026/12/17/podziemna-kopalnia-jako-laboratorium-przyszlosci-gzm-wspiera-badania-nad-nowymi-technologiami/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia przygotowała innowacyjny program dotacyjny, którego celem jest wykorzystanie dawnej podziemnej infrastruktury górniczej do zaawansowanych prac badawczo-rozwojowych. To pierwszy tego typu projekt w skali kraju.

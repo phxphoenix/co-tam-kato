@@ -10,7 +10,7 @@ location: "Katowice, ul. Gliwicka / ul. Bocheńskiego"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-drodze/Ulica-Gliwicka-w-Katowicach-ma-zostac-poszerzona-Jest-umowa-na-projekt-przebudowy/idn:13935"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Przygotowywana jest ważna inwestycja drogowa na katowicach Załężu. Spółka Katowickie Inwestycje S.A. podpisała umowę z wykonawcą dokumentacji projektowej rozbudowy ulicy Gliwickiej w sąsiedztwie skrzyżowania z ul. Bocheńskiego.

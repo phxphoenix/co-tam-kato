@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://silesion.pl/pociag-swiatecznych-marzen-dabrowa-katowice-raciborz/?utm_source=rss&utm_medium=rss&utm_campaign=pociag-swiatecznych-marzen-dabrowa-katowice-raciborz"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W piątek 18 grudnia 2026 roku na tory wyruszy druga edycja specjalnego przejazdu „Pociąg Świątecznych Marzeń” organizowanego przez Koleje Śląskie. Składem pojadą dzieci i młodzież z niepełnosprawnościami, w tym głównie osoby niesłyszące i słabosłyszące.

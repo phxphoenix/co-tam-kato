@@ -10,7 +10,7 @@ location: "Basen Brynów, Katowice"
 isAlert: true
 sourceUrl: "https://silesion.pl/basen-brynow-katowice-przerwa-technologiczna/?utm_source=rss&utm_medium=rss&utm_campaign=basen-brynow-katowice-przerwa-technologiczna"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Mieszkańcy Katowic korzystający z pływalni na Brynowie muszą zaplanować przerwę w treningach. Od poniedziałku 4 stycznia do niedzieli 31 stycznia 2027 roku obiekt będzie niedostępny dla odwiedzających ze względu na coroczną przerwę technologiczną.

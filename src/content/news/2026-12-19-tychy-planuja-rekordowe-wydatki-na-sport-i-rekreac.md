@@ -10,7 +10,7 @@ location: "Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/tychy-planuja-wydac-ok-907-mln-zl-na-sport-i-rekreacje-w-2027-roku"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zgodnie z projektem budżetu na nadchodzący rok, władze Tychów zamierzają przeznaczyć około 90,7 mln zł na rozwój sportu oraz rekreacji. Środki te wesprą lokalne kluby sportowe oraz pozwolą na realizację inwestycji w nowoczesną infrastrukturę.

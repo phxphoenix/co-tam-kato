@@ -10,7 +10,7 @@ location: "Bazylika w Tychach"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/final-tyskich-wieczorow-koledowych-w-bazylice-zabrzmi-kantata-bozonarodzeniowa"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Tyskie Wieczory Kolędowe zbliżają się do swojego kulminacyjnego punktu. Finał imprezy tradycyjnie zgromadzi miłośników muzyki chóralnej i świątecznych tradycji w tyskiej bazylice.

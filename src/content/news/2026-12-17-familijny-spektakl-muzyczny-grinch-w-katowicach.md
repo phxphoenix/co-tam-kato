@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i rodzin"
 sourceUrl: "https://pik.katowice.pl/grinch-spektakl-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W środę, 6 stycznia 2027 roku o godzinie 13:30 w Katowicach zostanie zaprezentowany spektakl muzyczny „Grinch” w reżyserii Piotra Wiśniewskiego.

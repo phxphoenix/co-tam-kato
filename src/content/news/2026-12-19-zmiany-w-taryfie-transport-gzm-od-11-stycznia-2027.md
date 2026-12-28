@@ -10,7 +10,7 @@ location: "Komunikacja miejska GZM"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/zmiany-cen-biletow-transport-gzm-od-11-stycznia-beda-obnizki-i-podwyzki"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląsko-Zagłębiowska Metropolia zapowiada zmiany w taryfie Transport GZM, które zaczną obowiązywać od 11 stycznia 2027 roku. Standardowy bilet 40-minutowy będzie kosztował 5 zł, a pasażerowie zyskają możliwość wygodniejszego podróżowania z przesiadkami dzięki nowym biletom pakietowym.

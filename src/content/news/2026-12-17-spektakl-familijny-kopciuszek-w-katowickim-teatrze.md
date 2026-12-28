@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "4-10 lat"
 sourceUrl: "https://ateneumteatr.pl/event/kopciuszek-20-2-2-4-3-2-3-3-2-2-3-2-2-2-2-2-2-2-3-2-2-2-2-2/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Teatr Lalki i Aktora Ateneum w Katowicach włącza do styczniowego repertuaru klasyczną baśń „Kopciuszek” w adaptacji Jonasza Pinoka. Najbliższy pokaz zaplanowano na piątek 15 stycznia 2027 roku o godzinie 09:30 na Scenie Ateneum przy ul. Św. Jana 10.

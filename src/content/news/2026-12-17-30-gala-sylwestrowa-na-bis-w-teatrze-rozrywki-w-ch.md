@@ -10,7 +10,7 @@ location: "Teatr Rozrywki - Duża Scena"
 isAlert: false
 sourceUrl: "https://teatr-rozrywki.pl/repertuar/949.html?view=event"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Teatr Rozrywki w Chorzowie zapowiada cykl powtórkowych pokazów swojego widowiska sylwestrowego „HOTEL: ROZRYWKA! 30. Gala Sylwestrowa NA BIS”. Pierwszy spektakl z cyklu odbędzie się w sobotę 2 stycznia 2027 roku o godzinie 19:00 na Dużej Scenie.

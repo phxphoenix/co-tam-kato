@@ -10,7 +10,7 @@ location: "Kompleks Sportowy Paprocany, Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/grand-prix-tychow-3-biegaczki-zdobyly-komplet-600-punktow"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zakończyła się edycja Grand Prix Tychów, w której trzy biegaczki – Martyna Nagórka, Jolanta Kajtoch oraz Teresa Stukator – wygrały wszystkie starty w swoich kategoriach, zdobywając komplet 600 punktów.
