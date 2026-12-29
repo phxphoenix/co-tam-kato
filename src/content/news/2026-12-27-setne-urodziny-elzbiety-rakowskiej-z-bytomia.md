@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/wyjatkowy-jubileusz-w-bytomiu-pani-elzbieta-swietowala-100-urodziny"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Niezwykły jubileusz świętowała w Bytomiu pani Elżbieta Rakowska, która dołączyła do honorowego grona stulatków mieszkających w mieście.

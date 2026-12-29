@@ -10,7 +10,7 @@ location: "Spodek Katowice"
 isAlert: false
 sourceUrl: "https://www.spodekkatowice.pl/pl/wydarzenia/festiwal-ezoteryki-i-rozwoju-osobistego-ezofest,4206.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicki Spodek zaprasza na kolejną edycję Festiwalu Ezoteryki i Rozwoju Osobistego EzoFest, która odbędzie się 23 stycznia 2027 roku.

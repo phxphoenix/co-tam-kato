@@ -10,7 +10,7 @@ location: "Urząd Miasta Chorzów"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/budzet-przyszlosc-stadionu-i-70-bonifikaty-na-mieszkania-wazne-decyzje-radnych-chorzowa"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Chorzowscy radni przyjęli uchwałę budżetową na 2027 rok podczas XXXIX sesji Rady Miasta. Określono w niej kluczowe wydatki inwestycyjne oraz bieżące utrzymanie miejskiej infrastruktury.

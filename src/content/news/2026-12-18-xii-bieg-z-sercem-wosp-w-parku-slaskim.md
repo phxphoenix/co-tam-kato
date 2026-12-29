@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/z-sercem-na-sportowo-bieg-wosp-powraca-do-parku-slaskiego"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miłośnicy aktywnego wypoczynku po raz kolejny będą mogli połączyć pasję do ruchu z pomaganiem. Na Polach Marsowych w TAURON Parku Śląskim zaplanowano XII Bieg z Sercem WOŚP oraz marsz Nordic Walking.

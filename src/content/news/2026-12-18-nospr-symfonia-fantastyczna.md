@@ -10,7 +10,7 @@ location: "NOSPR, Sala Koncertowa"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/nospr-s2-cambreling-von-oeyen"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Zapraszamy na wyjątkowy koncert symfoniczny w NOSPR, który odbędzie się 15 stycznia 2027 roku o godzinie 19:30. W programie m.in. „Symfonia fantastyczna”.

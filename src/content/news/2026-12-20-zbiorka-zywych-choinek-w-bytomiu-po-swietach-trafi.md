@@ -10,7 +10,7 @@ location: "Zaplecze Techniczne BZUK w Bytomiu"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/nie-wyrzucaj-choinki-po-swietach-w-bytomiu-moze-zyskac-drugie-zycie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Bytomski Zakład Usług Komunalnych rozpoczyna 9. edycję proekologicznej akcji zbiórki żywych choinek w doniczkach po okresie świątecznym. Zamiast trafiać do odpadów, ukorzenione drzewka zyskają drugie życie w przestrzeni miejskiej.

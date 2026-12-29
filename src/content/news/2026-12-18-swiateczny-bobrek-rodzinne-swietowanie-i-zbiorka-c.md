@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-12 lat"
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/bobrek-zamieni-sie-w-wioske-mikolaja-przed-nami-wyjatkowe-swiateczne-spotkanie"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W najbliższy wtorek, 22 grudnia, o godzinie 16:30 na placu zabaw przy ulicy Huty Julia w Bytomiu odbędzie się wydarzenie „Świąteczny Bobrek”.

@@ -10,7 +10,7 @@ location: "Gliwice"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/gliwice-z-najwyzsza-ocena-w-kraju-miejskie-finanse-na-solidnych-podstawach"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Grudniowy przegląd przeprowadzony przez agencję Fitch Ratings przyniósł Gliwicom najwyższą możliwą ocenę wiarygodności kredytowej w skali krajowej – AAA(pol). Miasto utrzymuje stabilne źródła dochodów oraz wysoką nadwyżkę operacyjną.

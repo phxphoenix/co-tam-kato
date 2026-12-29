@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://ateneumteatr.pl/event/kompania-kompletnej-kleski-2-2-2-2-2-2-2-2-2-2-2/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Teatr Lalki i Aktora Ateneum w Katowicach przygotował repertuarową propozycję dla najmłodszych miłośników sztuki teatralnej. Spektakl „Kompania Kompletnej Klęski” w reżyserii i według tekstu Urszuli Gołdowskiej będzie można zobaczyć na scenie przy ul. Św. Jana.

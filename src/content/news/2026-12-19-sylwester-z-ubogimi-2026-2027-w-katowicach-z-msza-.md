@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Sylwester-z-Ubogimi-20262027-w-Katowicach-z-msza-o-polnocy-Zamiast-imprezy-wybieraja-pomoc-potrzebujacym/idn:13882"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Noc sylwestrowa w Katowicach po raz kolejny upłynie pod znakiem solidarności i wsparcia dla najbardziej potrzebujących. Trzynasta edycja inicjatywy „Sylwester z Ubogimi” skierowana jest do osób samotnych, bezdomnych i znajdujących się w trudnej sytuacji życiowej.

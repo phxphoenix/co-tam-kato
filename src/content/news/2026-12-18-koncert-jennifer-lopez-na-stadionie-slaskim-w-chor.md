@@ -10,7 +10,7 @@ location: "Stadion Śląski, Chorzów"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/poza-katowicami/Koncert-Jennifer-Lopez-na-Stadionie-Slaskim-w-Chorzowie-Wiemy-kiedy-ruszy-sprzedaz-biletow/idn:13950"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Jedna z największych gwiazd światowej muzyki pop, Jennifer Lopez, powraca do Polski i zagra na Śląsku. Koncert odbędzie się 18 czerwca 2027 roku na Stadionie Śląskim w Chorzowie.

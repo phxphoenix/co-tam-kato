@@ -10,7 +10,7 @@ location: "Bytom, Rozbark"
 isAlert: true
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/niebezpieczny-wyciek-gazu-w-bytomiu-strazniczki-miejskie-uratowaly-82-letnia-seniorke"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Funkcjonariuszki Straży Miejskiej w Bytomiu zapobiegły potencjalnej tragedii w jednej z kamienic w dzielnicy Rozbark. W trakcie prowadzonych czynności strażniczki wyczuły silną woń ulatniającego się gazu i natychmiast przystąpiły do działania, zabezpieczając klatkę schodową oraz wzywając służby ratunkowe.

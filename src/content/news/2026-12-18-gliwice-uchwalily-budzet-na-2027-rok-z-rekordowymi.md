@@ -10,7 +10,7 @@ location: "Urząd Miejski w Gliwicach"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/gliwice-uchwalily-budzet-na-2027-rok-blisko-713-mln-zl-na-inwestycje"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Rada Miasta Gliwice przyjęła uchwałę budżetową na 2027 rok. Dochody miasta zaplanowano na poziomie 2,38 mld zł, natomiast wydatki wyniosą 2,67 mld zł. Kluczowym elementem nowego planu finansowego są wydatki majątkowe.

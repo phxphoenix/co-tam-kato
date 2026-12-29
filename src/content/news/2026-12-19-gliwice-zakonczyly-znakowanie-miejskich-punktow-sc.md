@@ -10,7 +10,7 @@ location: "Gliwice"
 isAlert: true
 sourceUrl: "http://gliwice.eu/aktualnosci/bezpieczne-gliwice/gliwice-zakonczyly-znakowanie-punktow-schronienia"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miasto Gliwice zakończyło proces znakowania 106 punktów schronienia wyznaczonych przez Państwową Straż Pożarną. Na elewacjach oraz drzwiach budynków pojawiły się specjalne tabliczki ze znakiem obrony cywilnej oraz zielone oznaczenia informacyjne.

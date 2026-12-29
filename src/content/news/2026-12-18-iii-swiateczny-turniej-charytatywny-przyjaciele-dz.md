@@ -10,7 +10,7 @@ location: "Hala MORiS, Chorzów"
 isAlert: false
 sourceUrl: "https://mojchorzow.pl/artykuly/artykul/legendy-ruchu-chorzow-znow-razem-na-boisku-w-sobote-wielki-turniej-charytatywny"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W sobotę 19 grudnia w hali MORiS w Chorzowie odbędzie się trzecia edycja Świątecznego Turnieju Charytatywnego „Przyjaciele Dzieciom”.

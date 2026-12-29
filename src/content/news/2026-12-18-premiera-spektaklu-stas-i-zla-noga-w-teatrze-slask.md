@@ -10,7 +10,7 @@ location: "Teatr Śląski, Scena w Malarni"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/stas-i-zla-noga/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 18 grudnia o godz. 10:00 na Scenie w Malarni odbędzie się spektakl „Staś i Zła Noga”. Przedstawienie realizowane jest z myślą o pełnej dostępności – zawiera napisy dla osób g/Głuchych i niedosłyszących. Bilety są już w otwartej sprzedaży.
