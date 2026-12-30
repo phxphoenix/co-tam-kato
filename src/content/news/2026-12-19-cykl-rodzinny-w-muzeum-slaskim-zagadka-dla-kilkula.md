@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-5 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8822"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie w Katowicach przygotowało kolejna odsłonę popularnego cyklu „Zagadka dla kilkulatka”. Spotkanie zatytułowane „Ruszamy na szczyt!” skierowane jest do dzieci w wieku od 3 do 5 lat oraz ich opiekunów.

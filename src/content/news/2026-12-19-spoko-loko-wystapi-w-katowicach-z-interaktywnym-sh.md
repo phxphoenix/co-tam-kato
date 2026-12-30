@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://pik.katowice.pl/spoko-loko-koncert-slask/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Wielbiciele radosnej muzyki dziecięcej będą mieli okazję do wspólnej zabawy na żywo. Zespół Spoko Loko zapowiedział swój występ w Katowicach, który odbędzie się w sobotę, 27 lutego 2027 roku, o godzinie 14:00.

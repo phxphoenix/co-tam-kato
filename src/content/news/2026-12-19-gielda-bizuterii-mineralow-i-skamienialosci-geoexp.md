@@ -10,7 +10,7 @@ location: "Spodek Katowice"
 isAlert: false
 sourceUrl: "https://www.spodekkatowice.pl/pl/wydarzenia/gielda-bizuterii-mineralow-i-skamienialosci-geoexpo,4204.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miłośnicy unikalnej biżuterii, rzadkich minerałów oraz skamieniałości z całego świata będą mieli okazję spotkać się w Katowicach. W dniach obejmujących 23 stycznia 2027 roku w hali Spodek odbędzie się popularna impreza wystawiennicza GeoExpo.

@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-5 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8822"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie przygotowało wyjątkową propozycję dla najmłodszych odkrywców. Cykl rodzinny „Zagadka dla kilkulatka” to kreatywne warsztaty połączone z odkrywaniem muzealnych wystaw poprzez ukryte tropy i zagadki.

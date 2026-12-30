@@ -10,7 +10,7 @@ location: "Centra Przesiadkowe Brynów i Zawodzie"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Ponad-347-tysiecy-wjazdow-na-parkingi-centrow-przesiadkowych-w-Katowicach-Ktore-sa-najpopularniejsze/idn:13952"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 System katowickich węzłów Park&Ride cieszy się rosnącym zainteresowaniem mieszkańców regionu i osób dojeżdżających do stolicy aglomeracji. W ciągu pierwszych dziesięciu miesięcy 2026 roku zarejestrowano ponad 347 tysięcy wjazdów na parkingi zlokalizowane przy węzłach przesiadkowych.

@@ -10,7 +10,7 @@ location: "NOSPR Katowice, Sala Kameralna"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/ekstra-klasa-29"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicka NOSPR kontynuuje swój ceniony cykl edukacyjny „Ekstra klasa”, przygotowując specjalne wydarzenia dla miłośników muzyki klasycznej. Najbliższy termin koncertu zaplanowano na 8 stycznia 2027 roku o godzinie 10:00, a kolejne odsłony odbędą się m.in. 13 stycznia oraz w lutym.

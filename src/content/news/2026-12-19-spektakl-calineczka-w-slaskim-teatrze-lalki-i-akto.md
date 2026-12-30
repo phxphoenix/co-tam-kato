@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-9 lat"
 sourceUrl: "https://ateneumteatr.pl/event/calineczka-12-3-2-2-2-2-2-2-2-3-2-3-2-2-2-2-2-2/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Śląski Teatr Lalki i Aktora Ateneum przygotował dla najmłodszych mieszkańców regionu niezwykłą propozycję repertuarową. Na scenie przy ul. Św. Jana 10 zaprezentowany zostanie spektakl „Calineczka” w reżyserii i wg tekstu Marty Guśniowskiej.
