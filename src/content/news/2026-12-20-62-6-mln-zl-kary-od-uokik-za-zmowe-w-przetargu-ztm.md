@@ -10,7 +10,7 @@ location: "Górnośląsko-Zagłębiowska Metropolia"
 isAlert: true
 sourceUrl: "https://silesion.pl/uokik-kary-zmowa-przetarg-ztm-autobusy/?utm_source=rss&utm_medium=rss&utm_campaign=uokik-kary-zmowa-przetarg-ztm-autobusy"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Prezes Urzędu Ochrony Konkurencji i Konsumentów (UOKiK) wydał decyzję nakładającą kary o łącznej wysokości 62 571 500 zł na dziesięciu przewoźników autobusowych świadczących usługi w aglomeracji katowickiej. Sprawa dotyczy przetargu organizowanego przez Zarząd Transportu Metropolitalnego na obsługę linii w latach 2022–2029.

@@ -10,7 +10,7 @@ location: "Dolina Trzech Stawów w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/OFF-Festival-Katowice-2027-Interpol-pierwszym-headlinerem/idn:13830"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Organizatorzy OFF Festival Katowice odsłonili pierwsze karty nadchodzącej edycji festiwalu. Główną gwiazdą wydarzenia został amerykański zespół post-punkowy Interpol, który po raz kolejny odwiedzi Polskę, by zaprezentować swoje kultowe utwory w katowickiej Dolinie Trzech Stawów.

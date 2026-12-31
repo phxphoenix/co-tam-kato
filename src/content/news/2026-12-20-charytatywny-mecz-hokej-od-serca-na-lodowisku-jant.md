@@ -10,7 +10,7 @@ location: "Lodowisko Jantor w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/sportowe/W-Katowicach-zagrali-w-hokeja-od-serca-Artysci-i-przedsiebiorcy-polaczyli-sily-by-pomagac-Zdjecia/idn:13954"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na lodowisku Jantor w Katowicach odbyła się szósta edycja wyjątkowego widowiska sportowo-charytatywnego „Hokej od Serca”. Wydarzenie zgromadziło na tafli reprezentantów świata kultury, sztuki oraz lokalnego biznesu, którzy wspólnie rywalizowali na lodzie w szczytnym celu.

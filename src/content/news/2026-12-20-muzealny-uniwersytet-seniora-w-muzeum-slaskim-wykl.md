@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-5 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-88210"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie kontynuuje spotkania w ramach Muzealnego Uniwersytetu Seniora. Kolejny wykład z cyklu „Opowieści o sztuce” odbędzie się 14 stycznia 2027 roku o godzinie 11:00.

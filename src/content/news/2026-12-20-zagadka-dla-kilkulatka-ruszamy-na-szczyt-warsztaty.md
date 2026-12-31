@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "3-5 lat"
 sourceUrl: "https://muzeumslaskie.pl/warsztaty-spotkania-i-wydarzenia-cykliczne/#elementor-tab-title-8822"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Muzeum Śląskie w Katowicach organizuje styczniową edycję popularnego cyklu rodzinnego „Zagadka dla kilkulatka”. Spotkanie pod hasłem „Ruszamy na szczyt!” zaplanowano na sobotę, 9 stycznia 2027 roku o godzinie 11:00.

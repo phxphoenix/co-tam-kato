@@ -10,7 +10,7 @@ location: "Teatr Śląski im. St. Wyspiańskiego w Katowicach"
 isAlert: false
 sourceUrl: "https://teatrslaski.art.pl/repertuar/koleda-z-aktorami-6/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W niedzielę, 20 grudnia 2026 roku o godzinie 12:00, na Dużej Scenie Teatru Śląskiego im. Stanisława Wyspiańskiego w Katowicach odbędzie się tradycyjne przedświąteczne spotkanie „Kolęda z Aktorami”.

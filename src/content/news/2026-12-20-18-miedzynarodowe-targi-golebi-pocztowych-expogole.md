@@ -10,7 +10,7 @@ location: "Międzynarodowe Centrum Kongresowe w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/EXPOGolebie-2027-w-Katowicach-Nadciaga-wielkie-swieto-hodowcow-golebi-pocztowych-Zdjecia/idn:13918"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Międzynarodowe Centrum Kongresowe w Katowicach przygotowuje się na przyjęcie tysięcy hodowców i miłośników gołębi pocztowych. W dniach 15–17 stycznia 2027 roku odbędą się tam 18. Międzynarodowe Targi Gołębi Pocztowych EXPOGołębie.

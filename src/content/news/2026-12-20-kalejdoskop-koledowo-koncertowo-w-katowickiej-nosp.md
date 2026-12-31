@@ -10,7 +10,7 @@ location: "NOSPR Katowice, Sala kameralna"
 isAlert: false
 sourceUrl: "https://nospr.org.pl/pl/kalendarz/kalejdoskop-51"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W ramach popularnego cyklu edukacyjnego „Kalejdoskop” katowicka NOSPR zaprasza na wyjątkowe wydarzenie zatytułowane „Kolędowo, koncertowo!”. Koncert odbędzie się 11 stycznia 2027 roku o godzinie 09:30 w Sali kameralnej.

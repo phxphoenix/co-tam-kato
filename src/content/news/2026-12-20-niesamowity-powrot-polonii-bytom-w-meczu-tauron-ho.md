@@ -10,7 +10,7 @@ location: "Lodowisko im. Braci Nikodemowiczów w Bytomiu"
 isAlert: false
 sourceUrl: "https://silesion.pl/polonia-bytom-unia-oswiecim-28-kolejka-tauron-hokej-ligi/?utm_source=rss&utm_medium=rss&utm_campaign=polonia-bytom-unia-oswiecim-28-kolejka-tauron-hokej-ligi"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kibice hokeja w Bytomiu byli świadkami niezwykłego widowiska. Zespół BS Polonia Bytom podejmował Unię Oświęcim w ramach 28. kolejki TAURON Hokej Ligi.

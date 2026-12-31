@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "bez ograniczeń"
 sourceUrl: "https://pik.katowice.pl/wieczor-nowoczesnej-iluzji-w-katowicach/"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W Katowicach zaplanowano wyjątkowy spektakl iluzjonistyczny pt. „Wieczór Nowoczesnej Iluzji”. Wydarzenie odbędzie się we wtorek, 19 stycznia 2027 roku o godzinie 19:00.

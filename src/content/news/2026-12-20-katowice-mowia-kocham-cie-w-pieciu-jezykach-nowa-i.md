@@ -10,7 +10,7 @@ location: "Dawny budynek Muzeum Śląskiego w Katowicach"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/kultura-i-rozrywka/Katowice-mowia-Kocham-Cie-w-pieciu-jezykach-Wyjatkowe-neony-rozswietlily-centrum-miasta-Zdjecia/idn:13927"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 W centrum Katowic odsłonięto nową instalację artystyczną, która ozdobiła elewację dawnego budynku Muzeum Śląskiego. Pięć świetlnych neonów przedstawia napis „Kocham Cię” w pięciu różnych językach.

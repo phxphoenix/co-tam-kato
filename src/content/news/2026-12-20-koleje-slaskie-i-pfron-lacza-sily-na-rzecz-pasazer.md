@@ -10,7 +10,7 @@ location: "Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Koleje-Slaskie-i-PFRON-podpisaly-porozumienie-Pracownicy-przejda-szkolenia-z-obslugi-pasazerow/idn:13921"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Koleje Śląskie zawarły oficjalne porozumienie z Państwowym Funduszem Rehabilitacji Osób Niepełnosprawnych (PFRON). Głównym celem wspólnych działań jest dalsze podnoszenie standardów obsługi pasażerów z niepełnosprawnościami i ograniczoną mobilnością.

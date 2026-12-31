@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://www.spodekkatowice.pl/pl/wydarzenia/event-terrarystyczny-i-botaniczny-dragon-expo,4205.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicki Spodek w styczniu stanie się centrum miłośników egzotycznej flory i fauny. Wydarzenie Dragon Expo zaplanowano na 23 stycznia 2027 roku. Na odwiedzających czekać będą wyjątkowe okazazy roślin, terraria oraz akcesoria hobbystyczne.
