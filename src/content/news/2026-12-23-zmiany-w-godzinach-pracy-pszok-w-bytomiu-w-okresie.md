@@ -10,7 +10,7 @@ location: "PSZOK Bytom, al. Jana Pawła II 10"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/pszok-w-bytomiu-zamknie-sie-23-grudnia-w-sylwestra-przyjmie-odpady-przez-4-godziny"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Mieszkańcy Bytomia planujący porządki lub oddanie zaległych przedmiotów powinni zwrócić uwagę na zmieniony harmonogram pracy Punktu Selektywnej Zbiórki Odpadów Komunalnych (PSZOK) przy al. Jana Pawła II 10.

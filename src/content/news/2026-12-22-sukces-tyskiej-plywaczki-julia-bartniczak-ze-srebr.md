@@ -10,7 +10,7 @@ location: "MOSM Tychy / Szczecin"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/julia-bartniczak-z-mosm-tychy-zdobyla-braz-czwarta-zawodniczke-wyprzedzila-o-011-s"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Świetny występ zawodniczki MOSM Tychy podczas Zimowych Mistrzostw Polski 14-latków w Szczecinie. Julia Bartniczak wywalczyła brązowy medal w finale wyścigu na 100 metrów stylem motylkowym.

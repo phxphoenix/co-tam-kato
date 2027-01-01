@@ -10,7 +10,7 @@ location: "ul. Worpie, Bytom-Karb"
 isAlert: false
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/na-ul-worpie-w-bytomiu-kierowcy-musza-zwolnic-nowy-limit-to-20-km-h"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kierowcy poruszający się po bytomskim Karbiu muszą przygotować się na zmiany w organizacji ruchu. Miejski Zarząd Dróg i Mostów wyznaczył nowy limit prędkości na odcinku ulicy Worpie.

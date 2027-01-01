@@ -10,7 +10,7 @@ location: "Bytom"
 isAlert: true
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/wyjezdzasz-na-swieta-policjanci-przypominaja-jak-zabezpieczyc-dom-przed-wlamaniem"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Okres świąteczno-noworoczny to czas wzmożonych wyjazdów i odwiedzin u bliskich, co często wykorzystują włamywacze. Policjanci z Bytomia apelują do mieszkańców, aby przed opuszczeniem domów zadbali o odpowiednie zabezpieczenie swojego mienia.

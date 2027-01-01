@@ -10,7 +10,7 @@ location: "ul. Oświęcimska, Tychy"
 isAlert: true
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/kradziez-roweru-w-tychach-policja-publikuje-zdjecia-i-prosi-o-pomoc"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Policjanci z Komendy Miejskiej Policji w Tychach prowadzą postępowanie w sprawie kradzieży roweru, do której doszło pod koniec października 2026 roku przy ulicy Oświęcimskiej. Za zgodą prokuratora opublikowany został wizerunek mężczyzny mogącego mieć bezpośredni związek ze zdarzeniem.

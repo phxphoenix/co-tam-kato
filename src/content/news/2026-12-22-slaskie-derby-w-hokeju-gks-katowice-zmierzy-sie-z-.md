@@ -10,7 +10,7 @@ location: "Lodowisko Katowice"
 isAlert: false
 sourceUrl: "https://silesion.pl/tauron-hokej-liga-29-kolejka-derby-gks-katowice-gks-tychy/?utm_source=rss&utm_medium=rss&utm_campaign=tauron-hokej-liga-29-kolejka-derby-gks-katowice-gks-tychy"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Przedświąteczna seria spotkań TAURON Hokej Ligi przyniesie wielkie emocje dla fanów sportu w regionie. We wtorek, 22 grudnia 2026 roku, na taflach odbędą się zacięte śląskie derby, w których GKS Katowice podejmować będzie drużynę GKS Tychy.

@@ -11,7 +11,7 @@ isAlert: false
 isForKids: true
 sourceUrl: "https://mojbytom.pl/artykuly/artykul/sow-cup-w-bytomiu-sportowcy-i-uczestnicy-turnieju-wsparli-dzieci"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Bytomska hala sportowa „Na Skarpie” po raz kolejny stała się centrum emocji i solidarności. Odbyła się tam 3. edycja turnieju SOW Cup, która zgromadziła miłośników aktywności fizycznej oraz sportowców z regionu.

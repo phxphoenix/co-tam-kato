@@ -10,7 +10,7 @@ location: "Urząd Miasta Katowice"
 isAlert: false
 sourceUrl: "https://mojekatowice.pl/artykuly/artykul/katowice-przeznacza-do-900-tys-zl-na-kulture-ruszyl-konkurs-ofert-na-2027-rok"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Miasto Katowice rozpoczęło nabór wniosków w ramach otwartego konkursu ofert na realizację zadań publicznych z zakresu kultury na 2027 rok. Łączna pula środków przeznaczonych na wsparcie lokalnych inicjatyw kulturalnych wynosi do 900 tysięcy złotych.

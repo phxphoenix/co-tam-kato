@@ -10,7 +10,7 @@ location: "Teatr Mały w Tychach"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/teatr-maly-w-tychach-dostanie-5-848-220-zl-zapowiada-premiery-i-festiwale"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Samorząd Tychów podjął decyzję o przyznaniu wsparcia finansowego dla Teatru Małego. Przyznana dotacja podmiotowa wynosi dokładnie 5 848 220 zł i zabezpiecza funkcjonowanie placówki w 2027 roku.

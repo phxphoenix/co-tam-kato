@@ -10,7 +10,7 @@ location: "Tychy"
 isAlert: false
 sourceUrl: "https://mojetychy.pl/artykuly/artykul/od-goralskich-wesel-do-klanu-piotr-cyrwus-opowiedzial-o-swojej-drodze-w-tychach"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Cykl spotkań autorskich i dyskusji z wybitnymi postaciami polskiej sceny kulturalnej „Tur Kultury” zapowiada pierwsze wydarzenie w nowym roku. 14 stycznia 2027 roku gościem publiczności w Tychach będzie aktor Bogdan Kalus.

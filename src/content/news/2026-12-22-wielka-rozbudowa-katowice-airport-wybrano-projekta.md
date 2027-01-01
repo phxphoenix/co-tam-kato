@@ -10,7 +10,7 @@ location: "Katowice Airport"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Wielka-rozbudowa-Katowice-Airport-Wybrano-projektanta-najwiekszej-inwestycji-w-historii-lotniska-Zdjecia/idn:13963"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowice Airport szykuje się na największą inwestycję w swojej historii. W poniedziałek, 21 grudnia, zaprezentowano projektanta oraz szczegółowe plany wieloletniej metamorfozy portu lotniczego w Pyrzowicach.
