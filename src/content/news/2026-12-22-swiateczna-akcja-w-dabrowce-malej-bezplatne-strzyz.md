@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "dla dzieci i seniorów"
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Bezplatne-strzyzenie-dla-dzieci-i-seniorow-w-Katowicach-Piekna-inicjatywa-salonu-z-Dabrowki-Malej/idn:13958"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Z wyjątkową świąteczną inicjatywą wyszedł salon fryzjerski Magiczne Piękno zlokalizowany w katowickiej Dąbrówce Małej. Do końca grudnia 2026 roku placówka oferuje bezpłatne strzyżenie dla dzieci z domów dziecka oraz lokalnych seniorów.

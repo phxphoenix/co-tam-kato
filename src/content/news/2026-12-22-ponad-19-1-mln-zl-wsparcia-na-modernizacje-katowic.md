@@ -10,7 +10,7 @@ location: "Zespół Szkoły Gastronomicznych, ul. Bednorza, Katowice"
 isAlert: false
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Katowice-pozyskaly-ponad-191-mln-zl-wsparcia-na-modernizacje-Gastronomika/idn:13960"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Katowicki „Gastronomik” przejdzie dużą transformację. Miasto Katowice pozyskało ponad 19,1 mln zł funduszy zewnętrznych na modernizację i rozbudowę placówki przy ulicy Bednorza w Szopienicach.

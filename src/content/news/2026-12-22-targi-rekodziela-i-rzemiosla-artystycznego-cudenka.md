@@ -10,7 +10,7 @@ location: "Spodek Katowice"
 isAlert: false
 sourceUrl: "https://www.spodekkatowice.pl/pl/wydarzenia/targi-rekodziela-i-rzemiosla-artystycznego-cudenka,4207.html"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Styczniowy kalendarz wydarzeń w Spodku wzbogacił się o Targi Rękodzieła i Rzemiosła Artystycznego Cudeńka. Na odwiedzających czekać będą stoiska z unikatowymi wyrobami od polskich twórców i rzemieślników.

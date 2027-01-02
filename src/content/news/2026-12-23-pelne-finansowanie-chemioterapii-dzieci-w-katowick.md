@@ -12,7 +12,7 @@ isForKids: true
 ageRange: "0-18 lat"
 sourceUrl: "https://www.wkatowicach.eu/informacje/w-katowicach/Neuroonkologia-dziecieca-w-GCZD-NFZ-zapewni-pelne-finansowanie-chemioterapii/idn:13618"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Górnośląskie Centrum Zdrowia Dziecka w Katowicach otrzymało oficjalną informację o korzystnym rozstrzygnięciu konkursu Narodowego Funduszu Zdrowia. Oznacza to, że od 1 stycznia 2027 roku oddział zajmujący się neuroonkologią dziecięcą zyska w pełni zabezpieczone finansowanie procedur chemioterapii.

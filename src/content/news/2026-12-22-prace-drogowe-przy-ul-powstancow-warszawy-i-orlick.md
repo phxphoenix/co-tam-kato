@@ -10,7 +10,7 @@ location: "Gliwice, rejon Placu Piłsudskiego i ul. Powstańców Warszawy"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/gliwice-buduja/prace-w-rejonie-powstancow-warszawy-i-orlickiego-juz-ostatnia-prosta"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Kierowcy poruszający się po Gliwicach w rejonie Placu Piłsudskiego mogą spodziewać się rychłego zakończenia uciążliwości związanych z przebudową. Wykonawca robót położył już przedostatnią warstwę nowej nawierzchni na odcinku od nowego ronda Orlickiego – Powstańców Warszawy w kierunku ulicy Gruszczyńskiego, dzięki czemu trasa jest przejezdna.

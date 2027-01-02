@@ -10,7 +10,7 @@ location: "ul. Gzichowska, Będzin"
 isAlert: true
 sourceUrl: "https://silesion.pl/bedzin-smiertelny-wypadek-ul-gzichowska-46-latek/?utm_source=rss&utm_medium=rss&utm_campaign=bedzin-smiertelny-wypadek-ul-gzichowska-46-latek"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Na ulicy Gzichowskiej w Będzinie doszło do tragicznego w skutkach zderzenia drogowego. W wyniku odniesionych obrażeń w szpitalu zmarł 46-letni obywatel Armenii.

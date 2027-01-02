@@ -10,7 +10,7 @@ location: "Teatr im. Tadeusza Różewicza w Gliwicach"
 isAlert: false
 sourceUrl: "http://gliwice.eu/aktualnosci/dzieje-sie/muzyczne-rozpoczecie-roku-z-gliwicka-orkiestra-kameralna"
 aiGenerated: true
-archived: false
+archived: true
 ---
 
 Świętowanie Nowego Roku w rytmie wiedeńskich walców i polek na stałe wpisało się w kalendarz kulturalny Gliwic. W środę, 6 stycznia 2027 roku o godzinie 18:00, na scenie Teatru im. Tadeusza Różewicza wystąpi Gliwicka Orkiestra Kameralna pod batutą wybitnego dyrygenta Rubena Silvy.
